@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Meridian Light-Surface Brand Mark">
+  <defs>
+    <linearGradient id="ml-emerald" x1="24" y1="96" x2="104" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="55%" stop-color="#0D7A5F"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ml-amber" x1="28" y1="36" x2="100" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="64" cy="64" r="41" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <line x1="64" y1="17" x2="64" y2="25" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <line x1="64" y1="103" x2="64" y2="111" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <line x1="17" y1="64" x2="25" y2="64" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="103" y1="64" x2="111" y2="64" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M29 80 C43 52, 54 44, 64 56 C74 68, 85 46, 99 36 L99 54 C85 62, 74 82, 64 70 C54 58, 43 66, 29 90 Z" fill="#0D7A5F" fill-opacity="0.12"/>
+  <line x1="64" y1="27" x2="64" y2="101" stroke="#E2E8F0" stroke-width="1.4"/>
+  <path d="M31 87 L45 45 L64 68 L83 41 L97 87" stroke="url(#ml-emerald)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 77 Q64 49 100 51" stroke="url(#ml-amber)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <polygon points="64,25 69,36 64,41 59,36" fill="#0F172A"/>
+  <circle cx="64" cy="68" r="4.5" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="83" cy="41" r="3.8" fill="#0D7A5F" stroke="#FFFFFF" stroke-width="1.8"/>
+</svg>

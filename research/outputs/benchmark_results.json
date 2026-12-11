@@ -1,0 +1,4931 @@
+{
+  "integrity": {
+    "all_valid": true,
+    "dataset_name": "Meridian Verified Multi-Asset ETF & Academic CRSP Factor Snapshot",
+    "generated_at_utc": "2026-12-11T07:24:47Z",
+    "checks": [
+      {
+        "file": "market_prices.csv",
+        "exists": true,
+        "valid": true,
+        "expected_sha256": "0d2eae32e2c573faf92cfa8e4a36d565bf2811c100657db5e7287c903363d8bd",
+        "actual_sha256": "0d2eae32e2c573faf92cfa8e4a36d565bf2811c100657db5e7287c903363d8bd",
+        "rows": 5229
+      },
+      {
+        "file": "macro_rates.csv",
+        "exists": true,
+        "valid": true,
+        "expected_sha256": "444d51322031200d43d1203f700efeaf006c2c6046400580e2f8674d60239fda",
+        "actual_sha256": "444d51322031200d43d1203f700efeaf006c2c6046400580e2f8674d60239fda",
+        "rows": 5229
+      },
+      {
+        "file": "fama_french_5_factors.csv",
+        "exists": true,
+        "valid": true,
+        "expected_sha256": "758c73bc908d6f47ce9278d15814551f3c32d320bc9b408587c796a1e6a7da88",
+        "actual_sha256": "758c73bc908d6f47ce9278d15814551f3c32d320bc9b408587c796a1e6a7da88",
+        "rows": 5201
+      },
+      {
+        "file": "kf_10_industry_prices.csv",
+        "exists": true,
+        "valid": true,
+        "expected_sha256": "a56ce42016deccad32572d07791d4078fc3768d24e31a0e71733b49d8d249df3",
+        "actual_sha256": "a56ce42016deccad32572d07791d4078fc3768d24e31a0e71733b49d8d249df3",
+        "rows": 5201
+      }
+    ]
+  },
+  "etf_multi_asset": {
+    "universe_id": "etf_multi_asset",
+    "title": "Multi-Asset Public ETF Universe (9 ETFs)",
+    "eval_start": "2007-06-01",
+    "eval_end": "2026-12-10",
+    "eval_days": 4914,
+    "cost_bps": 10.0,
+    "slippage_bps": 5.0,
+    "execution_lag_days": 1,
+    "rebalance_freq": "monthly",
+    "metrics": {
+      "equal_weight": {
+        "total_return": 2.59509,
+        "cagr": 0.06782,
+        "ann_volatility": 0.10378,
+        "sharpe": 0.5372,
+        "sortino": 0.7549,
+        "calmar": 0.21,
+        "max_drawdown": -0.3229,
+        "max_drawdown_days": 582,
+        "var_95_daily": -0.00956,
+        "cvar_95_daily": -0.01576,
+        "ulcer_index": 6.3948,
+        "skewness": -0.2239,
+        "excess_kurtosis": 9.0142,
+        "monthly_hit_rate": 0.6213,
+        "best_year": 0.19801,
+        "worst_year": -0.15761,
+        "annualized_turnover": 0.3481,
+        "cost_drag_ann": 0.00064,
+        "information_ratio_vs_60_40": -0.2119,
+        "tracking_error_vs_60_40": 0.04557
+      },
+      "benchmark_60_40": {
+        "total_return": 3.27436,
+        "cagr": 0.07734,
+        "ann_volatility": 0.11106,
+        "sharpe": 0.5889,
+        "sortino": 0.8336,
+        "calmar": 0.2382,
+        "max_drawdown": -0.32462,
+        "max_drawdown_days": 709,
+        "var_95_daily": -0.01052,
+        "cvar_95_daily": -0.01679,
+        "ulcer_index": 6.7189,
+        "skewness": -0.0267,
+        "excess_kurtosis": 11.6065,
+        "monthly_hit_rate": 0.6553,
+        "best_year": 0.21995,
+        "worst_year": -0.17952,
+        "annualized_turnover": 0.2394,
+        "cost_drag_ann": 0.00047,
+        "information_ratio_vs_60_40": 0.0,
+        "tracking_error_vs_60_40": 0.0
+      },
+      "min_variance_lw": {
+        "total_return": 1.01812,
+        "cagr": 0.03666,
+        "ann_volatility": 0.04329,
+        "sharpe": 0.5009,
+        "sortino": 0.7119,
+        "calmar": 0.2818,
+        "max_drawdown": -0.13013,
+        "max_drawdown_days": 691,
+        "var_95_daily": -0.00412,
+        "cvar_95_daily": -0.00625,
+        "ulcer_index": 2.9688,
+        "skewness": -0.0681,
+        "excess_kurtosis": 5.6039,
+        "monthly_hit_rate": 0.617,
+        "best_year": 0.10133,
+        "worst_year": -0.09212,
+        "annualized_turnover": 0.9505,
+        "cost_drag_ann": 0.00156,
+        "information_ratio_vs_60_40": -0.4819,
+        "tracking_error_vs_60_40": 0.09073
+      },
+      "hrp": {
+        "total_return": 0.90772,
+        "cagr": 0.03368,
+        "ann_volatility": 0.04264,
+        "sharpe": 0.4402,
+        "sortino": 0.6212,
+        "calmar": 0.2466,
+        "max_drawdown": -0.13659,
+        "max_drawdown_days": 635,
+        "var_95_daily": -0.00414,
+        "cvar_95_daily": -0.00618,
+        "ulcer_index": 3.1733,
+        "skewness": -0.165,
+        "excess_kurtosis": 5.3308,
+        "monthly_hit_rate": 0.6043,
+        "best_year": 0.10183,
+        "worst_year": -0.10404,
+        "annualized_turnover": 0.9474,
+        "cost_drag_ann": 0.00155,
+        "information_ratio_vs_60_40": -0.481,
+        "tracking_error_vs_60_40": 0.09695
+      },
+      "meridian_hmm_hrp": {
+        "total_return": 1.75929,
+        "cagr": 0.05343,
+        "ann_volatility": 0.06689,
+        "sharpe": 0.5834,
+        "sortino": 0.8177,
+        "calmar": 0.321,
+        "max_drawdown": -0.16643,
+        "max_drawdown_days": 602,
+        "var_95_daily": -0.00652,
+        "cvar_95_daily": -0.00977,
+        "ulcer_index": 4.1369,
+        "skewness": -0.345,
+        "excess_kurtosis": 4.8476,
+        "monthly_hit_rate": 0.6043,
+        "best_year": 0.16235,
+        "worst_year": -0.12461,
+        "annualized_turnover": 1.4314,
+        "cost_drag_ann": 0.00235,
+        "information_ratio_vs_60_40": -0.3291,
+        "tracking_error_vs_60_40": 0.08015
+      },
+      "meridian_conformal_bl": {
+        "total_return": 1.58439,
+        "cagr": 0.0499,
+        "ann_volatility": 0.06712,
+        "sharpe": 0.5316,
+        "sortino": 0.7497,
+        "calmar": 0.2836,
+        "max_drawdown": -0.17592,
+        "max_drawdown_days": 636,
+        "var_95_daily": -0.0067,
+        "cvar_95_daily": -0.00985,
+        "ulcer_index": 4.5625,
+        "skewness": -0.1622,
+        "excess_kurtosis": 4.0876,
+        "monthly_hit_rate": 0.583,
+        "best_year": 0.1528,
+        "worst_year": -0.13852,
+        "annualized_turnover": 1.2979,
+        "cost_drag_ann": 0.00213,
+        "information_ratio_vs_60_40": -0.3556,
+        "tracking_error_vs_60_40": 0.08358
+      }
+    },
+    "dsr": {
+      "equal_weight": {
+        "observed_sharpe_ann": 0.5372,
+        "psr_vs_zero": 0.9908,
+        "dsr": 0.8568,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 9.48,
+        "n_trials": 6,
+        "skewness": -0.2191,
+        "kurtosis_pearson": 12.0148
+      },
+      "benchmark_60_40": {
+        "observed_sharpe_ann": 0.5889,
+        "psr_vs_zero": 0.9952,
+        "dsr": 0.9026,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 7.85,
+        "n_trials": 6,
+        "skewness": -0.025,
+        "kurtosis_pearson": 14.6034
+      },
+      "min_variance_lw": {
+        "observed_sharpe_ann": 0.5009,
+        "psr_vs_zero": 0.9863,
+        "dsr": 0.8185,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 10.84,
+        "n_trials": 6,
+        "skewness": -0.0791,
+        "kurtosis_pearson": 8.6017
+      },
+      "hrp": {
+        "observed_sharpe_ann": 0.4402,
+        "psr_vs_zero": 0.9737,
+        "dsr": 0.7395,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 14.05,
+        "n_trials": 6,
+        "skewness": -0.1807,
+        "kurtosis_pearson": 8.3414
+      },
+      "meridian_hmm_hrp": {
+        "observed_sharpe_ann": 0.5834,
+        "psr_vs_zero": 0.9947,
+        "dsr": 0.8973,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 8.07,
+        "n_trials": 6,
+        "skewness": -0.3479,
+        "kurtosis_pearson": 7.8515
+      },
+      "meridian_conformal_bl": {
+        "observed_sharpe_ann": 0.5316,
+        "psr_vs_zero": 0.9903,
+        "dsr": 0.8517,
+        "expected_max_null_sharpe_ann": 0.2944,
+        "min_trl_years_95pct": 9.65,
+        "n_trials": 6,
+        "skewness": -0.1659,
+        "kurtosis_pearson": 7.0856
+      }
+    },
+    "bootstrap": {
+      "equal_weight": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1113,
+          0.9728
+        ],
+        "cagr_ci95": [
+          0.02198,
+          0.11299
+        ],
+        "max_drawdown_ci95": [
+          -0.42257,
+          -0.14773
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.2241,
+          0.1264
+        ],
+        "prob_beats_60_40_sharpe": 0.298,
+        "excess_sharpe_p_value": 0.596,
+        "statistically_significant_at_5pct": false
+      },
+      "benchmark_60_40": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1861,
+          0.9992
+        ],
+        "cagr_ci95": [
+          0.03073,
+          0.11891
+        ],
+        "max_drawdown_ci95": [
+          -0.41406,
+          -0.15317
+        ]
+      },
+      "min_variance_lw": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.0684,
+          1.0043
+        ],
+        "cagr_ci95": [
+          0.01833,
+          0.05771
+        ],
+        "max_drawdown_ci95": [
+          -0.17872,
+          -0.06447
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.4005,
+          0.2666
+        ],
+        "prob_beats_60_40_sharpe": 0.306,
+        "excess_sharpe_p_value": 0.612,
+        "statistically_significant_at_5pct": false
+      },
+      "hrp": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          -0.0051,
+          0.9482
+        ],
+        "cagr_ci95": [
+          0.01551,
+          0.05407
+        ],
+        "max_drawdown_ci95": [
+          -0.16881,
+          -0.0632
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.5137,
+          0.2568
+        ],
+        "prob_beats_60_40_sharpe": 0.222,
+        "excess_sharpe_p_value": 0.444,
+        "statistically_significant_at_5pct": false
+      },
+      "meridian_hmm_hrp": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1639,
+          1.0678
+        ],
+        "cagr_ci95": [
+          0.02446,
+          0.08581
+        ],
+        "max_drawdown_ci95": [
+          -0.25657,
+          -0.09555
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.3072,
+          0.3288
+        ],
+        "prob_beats_60_40_sharpe": 0.486,
+        "excess_sharpe_p_value": 0.972,
+        "statistically_significant_at_5pct": false
+      },
+      "meridian_conformal_bl": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.0971,
+          1.0352
+        ],
+        "cagr_ci95": [
+          0.01931,
+          0.08231
+        ],
+        "max_drawdown_ci95": [
+          -0.27424,
+          -0.09913
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.3851,
+          0.2806
+        ],
+        "prob_beats_60_40_sharpe": 0.376,
+        "excess_sharpe_p_value": 0.752,
+        "statistically_significant_at_5pct": false
+      }
+    },
+    "ff5": {
+      "equal_weight": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.01055,
+        "alpha_t_stat_hac": 0.91,
+        "alpha_p_value_hac": 0.3631,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.7527,
+        "adj_r_squared": 0.7524,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.448,
+            "t_stat": 54.102,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0115,
+            "t_stat": 0.92,
+            "p_value": 0.3579
+          },
+          "HML": {
+            "beta": -0.0035,
+            "t_stat": -0.274,
+            "p_value": 0.7844
+          },
+          "RMW": {
+            "beta": -0.0113,
+            "t_stat": -0.92,
+            "p_value": 0.3578
+          },
+          "CMA": {
+            "beta": 0.0227,
+            "t_stat": 1.097,
+            "p_value": 0.2729
+          }
+        }
+      },
+      "benchmark_60_40": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.00835,
+        "alpha_t_stat_hac": 1.306,
+        "alpha_p_value_hac": 0.1917,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9264,
+        "adj_r_squared": 0.9264,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.5445,
+            "t_stat": 75.954,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": -0.0464,
+            "t_stat": -6.129,
+            "p_value": 0.0
+          },
+          "HML": {
+            "beta": -0.0322,
+            "t_stat": -3.898,
+            "p_value": 0.0001
+          },
+          "RMW": {
+            "beta": 0.031,
+            "t_stat": 3.66,
+            "p_value": 0.0003
+          },
+          "CMA": {
+            "beta": 0.0196,
+            "t_stat": 1.557,
+            "p_value": 0.1195
+          }
+        }
+      },
+      "min_variance_lw": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.01132,
+        "alpha_t_stat_hac": 1.301,
+        "alpha_p_value_hac": 0.1932,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.2212,
+        "adj_r_squared": 0.2204,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.1047,
+            "t_stat": 17.2,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0066,
+            "t_stat": 0.758,
+            "p_value": 0.4485
+          },
+          "HML": {
+            "beta": -0.051,
+            "t_stat": -6.972,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": 0.0034,
+            "t_stat": 0.391,
+            "p_value": 0.696
+          },
+          "CMA": {
+            "beta": 0.0396,
+            "t_stat": 2.815,
+            "p_value": 0.0049
+          }
+        }
+      },
+      "hrp": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.01169,
+        "alpha_t_stat_hac": 1.272,
+        "alpha_p_value_hac": 0.2035,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.1284,
+        "adj_r_squared": 0.1275,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.0719,
+            "t_stat": 9.235,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0185,
+            "t_stat": 2.21,
+            "p_value": 0.0271
+          },
+          "HML": {
+            "beta": -0.0639,
+            "t_stat": -8.517,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": -0.0099,
+            "t_stat": -0.996,
+            "p_value": 0.3194
+          },
+          "CMA": {
+            "beta": 0.04,
+            "t_stat": 2.853,
+            "p_value": 0.0043
+          }
+        }
+      },
+      "meridian_hmm_hrp": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.01907,
+        "alpha_t_stat_hac": 1.54,
+        "alpha_p_value_hac": 0.1236,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.3459,
+        "adj_r_squared": 0.3453,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.1991,
+            "t_stat": 22.605,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0266,
+            "t_stat": 2.156,
+            "p_value": 0.0311
+          },
+          "HML": {
+            "beta": -0.0857,
+            "t_stat": -7.696,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": -0.0143,
+            "t_stat": -1.118,
+            "p_value": 0.2636
+          },
+          "CMA": {
+            "beta": 0.0865,
+            "t_stat": 4.52,
+            "p_value": 0.0
+          }
+        }
+      },
+      "meridian_conformal_bl": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": 0.01798,
+        "alpha_t_stat_hac": 1.392,
+        "alpha_p_value_hac": 0.1639,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.2835,
+        "adj_r_squared": 0.2827,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.1785,
+            "t_stat": 22.098,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0214,
+            "t_stat": 1.635,
+            "p_value": 0.1021
+          },
+          "HML": {
+            "beta": -0.0924,
+            "t_stat": -8.398,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": -0.0233,
+            "t_stat": -1.904,
+            "p_value": 0.0569
+          },
+          "CMA": {
+            "beta": 0.0788,
+            "t_stat": 3.878,
+            "p_value": 0.0001
+          }
+        }
+      }
+    },
+    "conformal_audit": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.7966,
+      "n_evaluated_predictions": 2070,
+      "mean_annualized_half_width": 0.6956,
+      "mean_abs_error_ann": 0.422,
+      "directional_hit_rate": 0.5295
+    },
+    "crisis_scorecard": [
+      {
+        "id": "gfc_2008",
+        "name": "2008 Global Financial Crisis",
+        "start": "2007-10-09",
+        "end": "2009-03-09",
+        "regime_type": "Deflationary Credit Crash",
+        "note": "Severe equity crash (-55% SPY); U.S. Treasuries acted as a strong flight-to-safety hedge.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.27266,
+            "max_drawdown": -0.3229,
+            "ann_volatility": 0.19379
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.32154,
+            "max_drawdown": -0.32462,
+            "ann_volatility": 0.2033
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": 0.01493,
+            "max_drawdown": -0.09491,
+            "ann_volatility": 0.05904
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": 0.03406,
+            "max_drawdown": -0.07053,
+            "ann_volatility": 0.05486
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.01377,
+            "max_drawdown": -0.11449,
+            "ann_volatility": 0.07443
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.02301,
+            "max_drawdown": -0.13498,
+            "ann_volatility": 0.0841
+          }
+        }
+      },
+      {
+        "id": "euro_2011",
+        "name": "2011 Euro Sovereign Debt & US Downgrade",
+        "start": "2011-04-29",
+        "end": "2011-10-03",
+        "regime_type": "Sovereign Stress",
+        "note": "Risk-off shock across global equities; Treasuries and Gold rallied strongly.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.05576,
+            "max_drawdown": -0.06803,
+            "ann_volatility": 0.11818
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.06543,
+            "max_drawdown": -0.08366,
+            "ann_volatility": 0.13355
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": 0.02664,
+            "max_drawdown": -0.01932,
+            "ann_volatility": 0.0424
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": 0.03018,
+            "max_drawdown": -0.02173,
+            "ann_volatility": 0.04595
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": 0.01967,
+            "max_drawdown": -0.02745,
+            "ann_volatility": 0.07281
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": 0.02979,
+            "max_drawdown": -0.02715,
+            "ann_volatility": 0.07278
+          }
+        }
+      },
+      {
+        "id": "fed_2018",
+        "name": "2018 Q4 Fed Tightening Selloff",
+        "start": "2018-09-20",
+        "end": "2018-12-24",
+        "regime_type": "Policy Tightening",
+        "note": "Sharp Q4 equity correction (-19% SPY) before Federal Reserve pivot.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.07555,
+            "max_drawdown": -0.08269,
+            "ann_volatility": 0.08388
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.10109,
+            "max_drawdown": -0.10551,
+            "ann_volatility": 0.11527
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.01025,
+            "max_drawdown": -0.01973,
+            "ann_volatility": 0.02931
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": 0.00851,
+            "max_drawdown": -0.0107,
+            "ann_volatility": 0.02284
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.02864,
+            "max_drawdown": -0.03987,
+            "ann_volatility": 0.05394
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.01853,
+            "max_drawdown": -0.03048,
+            "ann_volatility": 0.04594
+          }
+        }
+      },
+      {
+        "id": "covid_2020",
+        "name": "2020 COVID-19 Liquidity Shock",
+        "start": "2020-02-19",
+        "end": "2020-03-23",
+        "regime_type": "Acute Liquidity Crash",
+        "note": "Fastest 34% equity drawdown in modern history; brief dash-for-cash hit even safe havens.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.16539,
+            "max_drawdown": -0.1769,
+            "ann_volatility": 0.32916
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.18561,
+            "max_drawdown": -0.1879,
+            "ann_volatility": 0.38984
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.05517,
+            "max_drawdown": -0.07525,
+            "ann_volatility": 0.12855
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.05497,
+            "max_drawdown": -0.07476,
+            "ann_volatility": 0.1385
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.11185,
+            "max_drawdown": -0.1301,
+            "ann_volatility": 0.22357
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.0818,
+            "max_drawdown": -0.10842,
+            "ann_volatility": 0.17989
+          }
+        }
+      },
+      {
+        "id": "inflation_2022",
+        "name": "2022 Inflation & Dual Stock-Bond Shock",
+        "start": "2022-01-03",
+        "end": "2022-10-12",
+        "regime_type": "Inflationary Rate Surge",
+        "note": "Classic 60/40 failure: equities and long Treasuries fell simultaneously as stock-bond correlation flipped positive.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.18032,
+            "max_drawdown": -0.17824,
+            "ann_volatility": 0.12747
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.20726,
+            "max_drawdown": -0.20719,
+            "ann_volatility": 0.15451
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.11258,
+            "max_drawdown": -0.1214,
+            "ann_volatility": 0.06958
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.12451,
+            "max_drawdown": -0.12839,
+            "ann_volatility": 0.06589
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.15383,
+            "max_drawdown": -0.16139,
+            "ann_volatility": 0.09236
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.16081,
+            "max_drawdown": -0.16991,
+            "ann_volatility": 0.09846
+          }
+        }
+      },
+      {
+        "id": "ai_expansion_2023_2026",
+        "name": "2023\u20132026 Post-Inflation & AI Expansion",
+        "start": "2023-01-03",
+        "end": "2026-12-10",
+        "regime_type": "Concentration Bull Market",
+        "note": "Strong U.S. mega-cap equity rally under elevated T-bill yields; defensive diversified strategies typically lag concentrated equities here.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": 0.51738,
+            "max_drawdown": -0.08134,
+            "ann_volatility": 0.08717
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": 0.55236,
+            "max_drawdown": -0.10533,
+            "ann_volatility": 0.09664
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": 0.2327,
+            "max_drawdown": -0.04375,
+            "ann_volatility": 0.04653
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": 0.26037,
+            "max_drawdown": -0.04378,
+            "ann_volatility": 0.04696
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": 0.3763,
+            "max_drawdown": -0.06781,
+            "ann_volatility": 0.06925
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": 0.35654,
+            "max_drawdown": -0.07223,
+            "ann_volatility": 0.07276
+          }
+        }
+      }
+    ],
+    "regime_correlations": {
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "EFA",
+        "IEF",
+        "TLT",
+        "GLD",
+        "VNQ",
+        "DBC",
+        "SHY"
+      ],
+      "regimes": {
+        "0": {
+          "name": "Calm Expansion",
+          "days": 1848,
+          "share_pct": 0.3761,
+          "avg_pairwise_corr": 0.156,
+          "matrix": [
+            [
+              1.0,
+              0.905,
+              0.834,
+              -0.374,
+              -0.381,
+              -0.028,
+              0.62,
+              0.384,
+              -0.278
+            ],
+            [
+              0.905,
+              1.0,
+              0.717,
+              -0.3,
+              -0.304,
+              -0.027,
+              0.489,
+              0.284,
+              -0.227
+            ],
+            [
+              0.834,
+              0.717,
+              1.0,
+              -0.327,
+              -0.351,
+              0.055,
+              0.559,
+              0.448,
+              -0.199
+            ],
+            [
+              -0.374,
+              -0.3,
+              -0.327,
+              1.0,
+              0.92,
+              0.315,
+              -0.028,
+              -0.208,
+              0.761
+            ],
+            [
+              -0.381,
+              -0.304,
+              -0.351,
+              0.92,
+              1.0,
+              0.252,
+              -0.048,
+              -0.233,
+              0.598
+            ],
+            [
+              -0.028,
+              -0.027,
+              0.055,
+              0.315,
+              0.252,
+              1.0,
+              0.08,
+              0.301,
+              0.336
+            ],
+            [
+              0.62,
+              0.489,
+              0.559,
+              -0.028,
+              -0.048,
+              0.08,
+              1.0,
+              0.226,
+              -0.01
+            ],
+            [
+              0.384,
+              0.284,
+              0.448,
+              -0.208,
+              -0.233,
+              0.301,
+              0.226,
+              1.0,
+              -0.142
+            ],
+            [
+              -0.278,
+              -0.227,
+              -0.199,
+              0.761,
+              0.598,
+              0.336,
+              -0.01,
+              -0.142,
+              1.0
+            ]
+          ]
+        },
+        "1": {
+          "name": "Transitional / Inflationary",
+          "days": 2526,
+          "share_pct": 0.514,
+          "avg_pairwise_corr": 0.1987,
+          "matrix": [
+            [
+              1.0,
+              0.92,
+              0.889,
+              -0.217,
+              -0.237,
+              0.128,
+              0.736,
+              0.359,
+              -0.159
+            ],
+            [
+              0.92,
+              1.0,
+              0.779,
+              -0.16,
+              -0.172,
+              0.118,
+              0.623,
+              0.278,
+              -0.112
+            ],
+            [
+              0.889,
+              0.779,
+              1.0,
+              -0.188,
+              -0.225,
+              0.24,
+              0.689,
+              0.391,
+              -0.12
+            ],
+            [
+              -0.217,
+              -0.16,
+              -0.188,
+              1.0,
+              0.916,
+              0.194,
+              -0.118,
+              -0.197,
+              0.765
+            ],
+            [
+              -0.237,
+              -0.172,
+              -0.225,
+              0.916,
+              1.0,
+              0.121,
+              -0.129,
+              -0.235,
+              0.569
+            ],
+            [
+              0.128,
+              0.118,
+              0.24,
+              0.194,
+              0.121,
+              1.0,
+              0.101,
+              0.352,
+              0.24
+            ],
+            [
+              0.736,
+              0.623,
+              0.689,
+              -0.118,
+              -0.129,
+              0.101,
+              1.0,
+              0.24,
+              -0.1
+            ],
+            [
+              0.359,
+              0.278,
+              0.391,
+              -0.197,
+              -0.235,
+              0.352,
+              0.24,
+              1.0,
+              -0.125
+            ],
+            [
+              -0.159,
+              -0.112,
+              -0.12,
+              0.765,
+              0.569,
+              0.24,
+              -0.1,
+              -0.125,
+              1.0
+            ]
+          ]
+        },
+        "2": {
+          "name": "Crisis / Stress",
+          "days": 540,
+          "share_pct": 0.1099,
+          "avg_pairwise_corr": 0.1366,
+          "matrix": [
+            [
+              1.0,
+              0.942,
+              0.914,
+              -0.418,
+              -0.408,
+              0.014,
+              0.805,
+              0.481,
+              -0.357
+            ],
+            [
+              0.942,
+              1.0,
+              0.842,
+              -0.417,
+              -0.394,
+              0.025,
+              0.689,
+              0.42,
+              -0.369
+            ],
+            [
+              0.914,
+              0.842,
+              1.0,
+              -0.37,
+              -0.364,
+              0.099,
+              0.769,
+              0.522,
+              -0.319
+            ],
+            [
+              -0.418,
+              -0.417,
+              -0.37,
+              1.0,
+              0.889,
+              0.176,
+              -0.289,
+              -0.243,
+              0.777
+            ],
+            [
+              -0.408,
+              -0.394,
+              -0.364,
+              0.889,
+              1.0,
+              0.193,
+              -0.28,
+              -0.248,
+              0.554
+            ],
+            [
+              0.014,
+              0.025,
+              0.099,
+              0.176,
+              0.193,
+              1.0,
+              -0.043,
+              0.296,
+              0.083
+            ],
+            [
+              0.805,
+              0.689,
+              0.769,
+              -0.289,
+              -0.28,
+              -0.043,
+              1.0,
+              0.365,
+              -0.234
+            ],
+            [
+              0.481,
+              0.42,
+              0.522,
+              -0.243,
+              -0.248,
+              0.296,
+              0.365,
+              1.0,
+              -0.183
+            ],
+            [
+              -0.357,
+              -0.369,
+              -0.319,
+              0.777,
+              0.554,
+              0.083,
+              -0.234,
+              -0.183,
+              1.0
+            ]
+          ]
+        }
+      }
+    },
+    "cscv_pbo": {
+      "pbo": 0.3561,
+      "prob_oos_loss": 0.0054,
+      "n_combinations": 924,
+      "n_blocks": 12,
+      "n_variants": 18,
+      "median_is_sharpe": 0.7122,
+      "median_oos_sharpe": 0.6072,
+      "median_degradation": 0.1095,
+      "logit_histogram": [
+        {
+          "bin_center": -3.0,
+          "count": 17
+        },
+        {
+          "bin_center": -2.6,
+          "count": 0
+        },
+        {
+          "bin_center": -2.2,
+          "count": 25
+        },
+        {
+          "bin_center": -1.8,
+          "count": 35
+        },
+        {
+          "bin_center": -1.4,
+          "count": 34
+        },
+        {
+          "bin_center": -1.0,
+          "count": 54
+        },
+        {
+          "bin_center": -0.6,
+          "count": 83
+        },
+        {
+          "bin_center": -0.2,
+          "count": 81
+        },
+        {
+          "bin_center": 0.2,
+          "count": 60
+        },
+        {
+          "bin_center": 0.6,
+          "count": 35
+        },
+        {
+          "bin_center": 1.0,
+          "count": 19
+        },
+        {
+          "bin_center": 1.4,
+          "count": 32
+        },
+        {
+          "bin_center": 1.8,
+          "count": 74
+        },
+        {
+          "bin_center": 2.2,
+          "count": 121
+        },
+        {
+          "bin_center": 2.6,
+          "count": 0
+        },
+        {
+          "bin_center": 3.0,
+          "count": 254
+        }
+      ],
+      "is_vs_oos_scatter": [
+        {
+          "is_sharpe": 0.947,
+          "oos_sharpe": 0.192
+        },
+        {
+          "is_sharpe": 0.879,
+          "oos_sharpe": 0.258
+        },
+        {
+          "is_sharpe": 0.968,
+          "oos_sharpe": 0.448
+        },
+        {
+          "is_sharpe": 1.057,
+          "oos_sharpe": 0.045
+        },
+        {
+          "is_sharpe": 0.991,
+          "oos_sharpe": 0.168
+        },
+        {
+          "is_sharpe": 1.05,
+          "oos_sharpe": 0.119
+        },
+        {
+          "is_sharpe": 1.105,
+          "oos_sharpe": 0.098
+        },
+        {
+          "is_sharpe": 1.061,
+          "oos_sharpe": 0.07
+        },
+        {
+          "is_sharpe": 1.051,
+          "oos_sharpe": 0.002
+        },
+        {
+          "is_sharpe": 0.945,
+          "oos_sharpe": 0.448
+        },
+        {
+          "is_sharpe": 1.079,
+          "oos_sharpe": 0.35
+        },
+        {
+          "is_sharpe": 0.671,
+          "oos_sharpe": 0.531
+        },
+        {
+          "is_sharpe": 0.679,
+          "oos_sharpe": 0.436
+        },
+        {
+          "is_sharpe": 0.742,
+          "oos_sharpe": 0.495
+        },
+        {
+          "is_sharpe": 0.878,
+          "oos_sharpe": 0.247
+        },
+        {
+          "is_sharpe": 0.795,
+          "oos_sharpe": 0.23
+        },
+        {
+          "is_sharpe": 0.775,
+          "oos_sharpe": 0.204
+        },
+        {
+          "is_sharpe": 0.711,
+          "oos_sharpe": 0.68
+        },
+        {
+          "is_sharpe": 0.841,
+          "oos_sharpe": 0.403
+        },
+        {
+          "is_sharpe": 0.458,
+          "oos_sharpe": 0.811
+        },
+        {
+          "is_sharpe": 0.873,
+          "oos_sharpe": 0.257
+        },
+        {
+          "is_sharpe": 0.875,
+          "oos_sharpe": 0.204
+        },
+        {
+          "is_sharpe": 0.721,
+          "oos_sharpe": 0.672
+        },
+        {
+          "is_sharpe": 0.849,
+          "oos_sharpe": 0.568
+        },
+        {
+          "is_sharpe": 0.503,
+          "oos_sharpe": 0.609
+        },
+        {
+          "is_sharpe": 0.932,
+          "oos_sharpe": 0.2
+        },
+        {
+          "is_sharpe": 0.362,
+          "oos_sharpe": 0.77
+        },
+        {
+          "is_sharpe": 0.601,
+          "oos_sharpe": 0.618
+        },
+        {
+          "is_sharpe": 0.864,
+          "oos_sharpe": 0.222
+        },
+        {
+          "is_sharpe": 0.822,
+          "oos_sharpe": 0.577
+        },
+        {
+          "is_sharpe": 0.757,
+          "oos_sharpe": 0.503
+        },
+        {
+          "is_sharpe": 0.868,
+          "oos_sharpe": 0.413
+        },
+        {
+          "is_sharpe": 1.002,
+          "oos_sharpe": 0.243
+        },
+        {
+          "is_sharpe": 0.894,
+          "oos_sharpe": 0.165
+        },
+        {
+          "is_sharpe": 0.88,
+          "oos_sharpe": 0.336
+        },
+        {
+          "is_sharpe": 0.82,
+          "oos_sharpe": 0.577
+        },
+        {
+          "is_sharpe": 0.969,
+          "oos_sharpe": 0.323
+        },
+        {
+          "is_sharpe": 0.557,
+          "oos_sharpe": 0.672
+        },
+        {
+          "is_sharpe": 0.942,
+          "oos_sharpe": 0.325
+        },
+        {
+          "is_sharpe": 0.929,
+          "oos_sharpe": 0.172
+        },
+        {
+          "is_sharpe": 0.833,
+          "oos_sharpe": 0.571
+        },
+        {
+          "is_sharpe": 0.97,
+          "oos_sharpe": 0.473
+        },
+        {
+          "is_sharpe": 0.598,
+          "oos_sharpe": 0.619
+        },
+        {
+          "is_sharpe": 1.017,
+          "oos_sharpe": 0.255
+        },
+        {
+          "is_sharpe": 0.434,
+          "oos_sharpe": 0.973
+        },
+        {
+          "is_sharpe": 0.704,
+          "oos_sharpe": 0.488
+        },
+        {
+          "is_sharpe": 0.935,
+          "oos_sharpe": 0.289
+        },
+        {
+          "is_sharpe": 0.935,
+          "oos_sharpe": 0.477
+        },
+        {
+          "is_sharpe": 0.712,
+          "oos_sharpe": 0.333
+        },
+        {
+          "is_sharpe": 0.694,
+          "oos_sharpe": 0.315
+        },
+        {
+          "is_sharpe": 0.588,
+          "oos_sharpe": 0.794
+        },
+        {
+          "is_sharpe": 0.742,
+          "oos_sharpe": 0.514
+        },
+        {
+          "is_sharpe": 0.375,
+          "oos_sharpe": 0.878
+        },
+        {
+          "is_sharpe": 0.801,
+          "oos_sharpe": 0.45
+        },
+        {
+          "is_sharpe": 0.203,
+          "oos_sharpe": 1.209
+        },
+        {
+          "is_sharpe": 0.481,
+          "oos_sharpe": 0.748
+        },
+        {
+          "is_sharpe": 0.693,
+          "oos_sharpe": 0.525
+        },
+        {
+          "is_sharpe": 0.691,
+          "oos_sharpe": 0.701
+        },
+        {
+          "is_sharpe": 0.818,
+          "oos_sharpe": 0.442
+        },
+        {
+          "is_sharpe": 0.213,
+          "oos_sharpe": 0.907
+        },
+        {
+          "is_sharpe": 0.523,
+          "oos_sharpe": 0.698
+        },
+        {
+          "is_sharpe": 0.743,
+          "oos_sharpe": 0.482
+        },
+        {
+          "is_sharpe": 0.702,
+          "oos_sharpe": 0.693
+        },
+        {
+          "is_sharpe": 0.469,
+          "oos_sharpe": 0.746
+        },
+        {
+          "is_sharpe": 0.455,
+          "oos_sharpe": 0.928
+        },
+        {
+          "is_sharpe": 0.479,
+          "oos_sharpe": 0.933
+        },
+        {
+          "is_sharpe": 0.925,
+          "oos_sharpe": 0.213
+        },
+        {
+          "is_sharpe": 1.018,
+          "oos_sharpe": 0.146
+        },
+        {
+          "is_sharpe": 1.111,
+          "oos_sharpe": 0.188
+        },
+        {
+          "is_sharpe": 1.026,
+          "oos_sharpe": 0.269
+        },
+        {
+          "is_sharpe": 0.947,
+          "oos_sharpe": 0.433
+        },
+        {
+          "is_sharpe": 0.965,
+          "oos_sharpe": 0.436
+        },
+        {
+          "is_sharpe": 1.113,
+          "oos_sharpe": 0.22
+        },
+        {
+          "is_sharpe": 0.662,
+          "oos_sharpe": 0.748
+        },
+        {
+          "is_sharpe": 0.991,
+          "oos_sharpe": 0.123
+        },
+        {
+          "is_sharpe": 0.978,
+          "oos_sharpe": 0.132
+        },
+        {
+          "is_sharpe": 0.98,
+          "oos_sharpe": 0.433
+        },
+        {
+          "is_sharpe": 1.126,
+          "oos_sharpe": 0.246
+        },
+        {
+          "is_sharpe": 0.668,
+          "oos_sharpe": 0.735
+        },
+        {
+          "is_sharpe": 1.113,
+          "oos_sharpe": 0.309
+        },
+        {
+          "is_sharpe": 0.584,
+          "oos_sharpe": 0.703
+        },
+        {
+          "is_sharpe": 0.791,
+          "oos_sharpe": 0.59
+        },
+        {
+          "is_sharpe": 1.058,
+          "oos_sharpe": 0.331
+        },
+        {
+          "is_sharpe": 1.082,
+          "oos_sharpe": 0.338
+        },
+        {
+          "is_sharpe": 0.804,
+          "oos_sharpe": 0.463
+        },
+        {
+          "is_sharpe": 0.742,
+          "oos_sharpe": 0.393
+        },
+        {
+          "is_sharpe": 0.738,
+          "oos_sharpe": 0.658
+        },
+        {
+          "is_sharpe": 0.889,
+          "oos_sharpe": 0.411
+        },
+        {
+          "is_sharpe": 0.452,
+          "oos_sharpe": 0.99
+        },
+        {
+          "is_sharpe": 0.94,
+          "oos_sharpe": 0.345
+        },
+        {
+          "is_sharpe": 0.345,
+          "oos_sharpe": 1.065
+        },
+        {
+          "is_sharpe": 0.57,
+          "oos_sharpe": 0.838
+        },
+        {
+          "is_sharpe": 0.826,
+          "oos_sharpe": 0.566
+        },
+        {
+          "is_sharpe": 0.841,
+          "oos_sharpe": 0.565
+        },
+        {
+          "is_sharpe": 0.887,
+          "oos_sharpe": 0.53
+        },
+        {
+          "is_sharpe": 0.347,
+          "oos_sharpe": 1.049
+        },
+        {
+          "is_sharpe": 0.576,
+          "oos_sharpe": 0.825
+        },
+        {
+          "is_sharpe": 0.838,
+          "oos_sharpe": 0.56
+        },
+        {
+          "is_sharpe": 0.854,
+          "oos_sharpe": 0.559
+        },
+        {
+          "is_sharpe": 0.598,
+          "oos_sharpe": 0.8
+        },
+        {
+          "is_sharpe": 0.601,
+          "oos_sharpe": 0.788
+        },
+        {
+          "is_sharpe": 0.616,
+          "oos_sharpe": 0.784
+        },
+        {
+          "is_sharpe": 0.946,
+          "oos_sharpe": 0.385
+        },
+        {
+          "is_sharpe": 0.839,
+          "oos_sharpe": 0.357
+        },
+        {
+          "is_sharpe": 0.852,
+          "oos_sharpe": 0.559
+        },
+        {
+          "is_sharpe": 1.044,
+          "oos_sharpe": 0.337
+        },
+        {
+          "is_sharpe": 0.548,
+          "oos_sharpe": 0.87
+        },
+        {
+          "is_sharpe": 1.084,
+          "oos_sharpe": 0.27
+        },
+        {
+          "is_sharpe": 0.445,
+          "oos_sharpe": 0.952
+        },
+        {
+          "is_sharpe": 0.67,
+          "oos_sharpe": 0.725
+        },
+        {
+          "is_sharpe": 0.937,
+          "oos_sharpe": 0.463
+        },
+        {
+          "is_sharpe": 0.957,
+          "oos_sharpe": 0.466
+        },
+        {
+          "is_sharpe": 1.029,
+          "oos_sharpe": 0.315
+        },
+        {
+          "is_sharpe": 0.449,
+          "oos_sharpe": 0.938
+        },
+        {
+          "is_sharpe": 0.678,
+          "oos_sharpe": 0.714
+        },
+        {
+          "is_sharpe": 0.951,
+          "oos_sharpe": 0.459
+        },
+        {
+          "is_sharpe": 0.974,
+          "oos_sharpe": 0.463
+        },
+        {
+          "is_sharpe": 0.701,
+          "oos_sharpe": 0.69
+        },
+        {
+          "is_sharpe": 0.708,
+          "oos_sharpe": 0.684
+        },
+        {
+          "is_sharpe": 0.717,
+          "oos_sharpe": 0.673
+        },
+        {
+          "is_sharpe": 0.851,
+          "oos_sharpe": 0.456
+        },
+        {
+          "is_sharpe": 0.21,
+          "oos_sharpe": 1.167
+        },
+        {
+          "is_sharpe": 0.448,
+          "oos_sharpe": 0.951
+        },
+        {
+          "is_sharpe": 0.709,
+          "oos_sharpe": 0.684
+        },
+        {
+          "is_sharpe": 0.72,
+          "oos_sharpe": 0.68
+        },
+        {
+          "is_sharpe": 0.47,
+          "oos_sharpe": 0.926
+        },
+        {
+          "is_sharpe": 0.468,
+          "oos_sharpe": 0.91
+        },
+        {
+          "is_sharpe": 0.49,
+          "oos_sharpe": 0.912
+        },
+        {
+          "is_sharpe": 0.474,
+          "oos_sharpe": 0.912
+        },
+        {
+          "is_sharpe": 0.473,
+          "oos_sharpe": 0.898
+        },
+        {
+          "is_sharpe": 0.495,
+          "oos_sharpe": 0.899
+        },
+        {
+          "is_sharpe": 0.468,
+          "oos_sharpe": 0.941
+        }
+      ],
+      "variant_labels": [
+        "min_variance_lw|lb=63|monthly",
+        "hrp|lb=63|monthly",
+        "meridian_hmm_hrp|lb=63|monthly",
+        "min_variance_lw|lb=63|quarterly",
+        "hrp|lb=63|quarterly",
+        "meridian_hmm_hrp|lb=63|quarterly",
+        "min_variance_lw|lb=126|monthly",
+        "hrp|lb=126|monthly",
+        "meridian_hmm_hrp|lb=126|monthly",
+        "min_variance_lw|lb=126|quarterly",
+        "hrp|lb=126|quarterly",
+        "meridian_hmm_hrp|lb=126|quarterly",
+        "min_variance_lw|lb=252|monthly",
+        "hrp|lb=252|monthly",
+        "meridian_hmm_hrp|lb=252|monthly",
+        "min_variance_lw|lb=252|quarterly",
+        "hrp|lb=252|quarterly",
+        "meridian_hmm_hrp|lb=252|quarterly"
+      ]
+    },
+    "cost_sensitivity": {
+      "bps_sweep": [
+        {
+          "total_friction_bps": 0.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.06846,
+              "sharpe": 0.5429,
+              "max_drawdown": -0.32228
+            },
+            "benchmark_60_40": {
+              "cagr": 0.07781,
+              "sharpe": 0.5928,
+              "max_drawdown": -0.3241
+            },
+            "hrp": {
+              "cagr": 0.03523,
+              "sharpe": 0.4755,
+              "max_drawdown": -0.13589
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.05577,
+              "sharpe": 0.6167,
+              "max_drawdown": -0.16522
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.05202,
+              "sharpe": 0.5619,
+              "max_drawdown": -0.17363
+            }
+          }
+        },
+        {
+          "total_friction_bps": 5.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.06825,
+              "sharpe": 0.541,
+              "max_drawdown": -0.32249
+            },
+            "benchmark_60_40": {
+              "cagr": 0.07765,
+              "sharpe": 0.5915,
+              "max_drawdown": -0.32428
+            },
+            "hrp": {
+              "cagr": 0.03471,
+              "sharpe": 0.4638,
+              "max_drawdown": -0.13613
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.05499,
+              "sharpe": 0.6056,
+              "max_drawdown": -0.16562
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.05131,
+              "sharpe": 0.5518,
+              "max_drawdown": -0.17439
+            }
+          }
+        },
+        {
+          "total_friction_bps": 10.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.06803,
+              "sharpe": 0.5391,
+              "max_drawdown": -0.3227
+            },
+            "benchmark_60_40": {
+              "cagr": 0.0775,
+              "sharpe": 0.5902,
+              "max_drawdown": -0.32445
+            },
+            "hrp": {
+              "cagr": 0.03419,
+              "sharpe": 0.452,
+              "max_drawdown": -0.13636
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.05421,
+              "sharpe": 0.5945,
+              "max_drawdown": -0.16602
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.05061,
+              "sharpe": 0.5417,
+              "max_drawdown": -0.17515
+            }
+          }
+        },
+        {
+          "total_friction_bps": 25.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.06739,
+              "sharpe": 0.5333,
+              "max_drawdown": -0.32332
+            },
+            "benchmark_60_40": {
+              "cagr": 0.07703,
+              "sharpe": 0.5863,
+              "max_drawdown": -0.32497
+            },
+            "hrp": {
+              "cagr": 0.03265,
+              "sharpe": 0.4167,
+              "max_drawdown": -0.13705
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.05187,
+              "sharpe": 0.5612,
+              "max_drawdown": -0.1673
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.04848,
+              "sharpe": 0.5115,
+              "max_drawdown": -0.17744
+            }
+          }
+        },
+        {
+          "total_friction_bps": 50.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.06633,
+              "sharpe": 0.5237,
+              "max_drawdown": -0.32436
+            },
+            "benchmark_60_40": {
+              "cagr": 0.07624,
+              "sharpe": 0.5798,
+              "max_drawdown": -0.32586
+            },
+            "hrp": {
+              "cagr": 0.03007,
+              "sharpe": 0.3577,
+              "max_drawdown": -0.13821
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.04797,
+              "sharpe": 0.5056,
+              "max_drawdown": -0.17
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.04495,
+              "sharpe": 0.4609,
+              "max_drawdown": -0.18123
+            }
+          }
+        },
+        {
+          "total_friction_bps": 100.0,
+          "strategies": {
+            "equal_weight": {
+              "cagr": 0.0642,
+              "sharpe": 0.5045,
+              "max_drawdown": -0.32644
+            },
+            "benchmark_60_40": {
+              "cagr": 0.07468,
+              "sharpe": 0.5667,
+              "max_drawdown": -0.32772
+            },
+            "hrp": {
+              "cagr": 0.02493,
+              "sharpe": 0.2397,
+              "max_drawdown": -0.14095
+            },
+            "meridian_hmm_hrp": {
+              "cagr": 0.04022,
+              "sharpe": 0.394,
+              "max_drawdown": -0.17573
+            },
+            "meridian_conformal_bl": {
+              "cagr": 0.03791,
+              "sharpe": 0.3597,
+              "max_drawdown": -0.18877
+            }
+          }
+        }
+      ],
+      "execution_lag_t2_at_15bps": {
+        "equal_weight": {
+          "cagr": 0.06782,
+          "sharpe": 0.5372,
+          "max_drawdown": -0.3229
+        },
+        "benchmark_60_40": {
+          "cagr": 0.07734,
+          "sharpe": 0.5889,
+          "max_drawdown": -0.32462
+        },
+        "hrp": {
+          "cagr": 0.03411,
+          "sharpe": 0.4489,
+          "max_drawdown": -0.13709
+        },
+        "meridian_hmm_hrp": {
+          "cagr": 0.05512,
+          "sharpe": 0.6094,
+          "max_drawdown": -0.16334
+        },
+        "meridian_conformal_bl": {
+          "cagr": 0.05151,
+          "sharpe": 0.5548,
+          "max_drawdown": -0.17558
+        }
+      }
+    }
+  },
+  "kf_10_industry": {
+    "universe_id": "kf_10_industry",
+    "title": "Kenneth French 10 Industry CRSP Portfolios (Survivorship-Bias-Free)",
+    "eval_start": "2007-06-01",
+    "eval_end": "2026-10-30",
+    "eval_days": 4886,
+    "cost_bps": 10.0,
+    "slippage_bps": 5.0,
+    "execution_lag_days": 1,
+    "rebalance_freq": "monthly",
+    "metrics": {
+      "equal_weight": {
+        "total_return": 5.87233,
+        "cagr": 0.10452,
+        "ann_volatility": 0.19081,
+        "sharpe": 0.5375,
+        "sortino": 0.7503,
+        "calmar": 0.1981,
+        "max_drawdown": -0.52753,
+        "max_drawdown_days": 818,
+        "var_95_daily": -0.0177,
+        "cvar_95_daily": -0.02938,
+        "ulcer_index": 10.9412,
+        "skewness": -0.2844,
+        "excess_kurtosis": 12.2668,
+        "monthly_hit_rate": 0.6609,
+        "best_year": 0.33799,
+        "worst_year": -0.35145,
+        "annualized_turnover": 0.3208,
+        "cost_drag_ann": 0.00062,
+        "information_ratio_vs_60_40": 0.0,
+        "tracking_error_vs_60_40": 0.0
+      },
+      "benchmark_60_40": {
+        "total_return": 5.87233,
+        "cagr": 0.10452,
+        "ann_volatility": 0.19081,
+        "sharpe": 0.5375,
+        "sortino": 0.7503,
+        "calmar": 0.1981,
+        "max_drawdown": -0.52753,
+        "max_drawdown_days": 818,
+        "var_95_daily": -0.0177,
+        "cvar_95_daily": -0.02938,
+        "ulcer_index": 10.9412,
+        "skewness": -0.2844,
+        "excess_kurtosis": 12.2668,
+        "monthly_hit_rate": 0.6609,
+        "best_year": 0.33799,
+        "worst_year": -0.35145,
+        "annualized_turnover": 0.3208,
+        "cost_drag_ann": 0.00062,
+        "information_ratio_vs_60_40": 0.0,
+        "tracking_error_vs_60_40": 0.0
+      },
+      "min_variance_lw": {
+        "total_return": 4.163,
+        "cagr": 0.08835,
+        "ann_volatility": 0.15358,
+        "sharpe": 0.5297,
+        "sortino": 0.7421,
+        "calmar": 0.2316,
+        "max_drawdown": -0.3815,
+        "max_drawdown_days": 721,
+        "var_95_daily": -0.01395,
+        "cvar_95_daily": -0.02314,
+        "ulcer_index": 7.5529,
+        "skewness": -0.1545,
+        "excess_kurtosis": 16.5937,
+        "monthly_hit_rate": 0.6266,
+        "best_year": 0.30819,
+        "worst_year": -0.23156,
+        "annualized_turnover": 2.1789,
+        "cost_drag_ann": 0.00365,
+        "information_ratio_vs_60_40": -0.2908,
+        "tracking_error_vs_60_40": 0.0729
+      },
+      "hrp": {
+        "total_return": 4.70795,
+        "cagr": 0.094,
+        "ann_volatility": 0.17335,
+        "sharpe": 0.5179,
+        "sortino": 0.7238,
+        "calmar": 0.1954,
+        "max_drawdown": -0.48101,
+        "max_drawdown_days": 807,
+        "var_95_daily": -0.0157,
+        "cvar_95_daily": -0.02661,
+        "ulcer_index": 9.6684,
+        "skewness": -0.2209,
+        "excess_kurtosis": 14.5635,
+        "monthly_hit_rate": 0.6567,
+        "best_year": 0.3264,
+        "worst_year": -0.31422,
+        "annualized_turnover": 2.6443,
+        "cost_drag_ann": 0.00443,
+        "information_ratio_vs_60_40": -0.3698,
+        "tracking_error_vs_60_40": 0.03454
+      },
+      "meridian_hmm_hrp": {
+        "total_return": 4.83304,
+        "cagr": 0.09522,
+        "ann_volatility": 0.17644,
+        "sharpe": 0.5183,
+        "sortino": 0.7226,
+        "calmar": 0.1964,
+        "max_drawdown": -0.48491,
+        "max_drawdown_days": 807,
+        "var_95_daily": -0.01618,
+        "cvar_95_daily": -0.02717,
+        "ulcer_index": 9.8332,
+        "skewness": -0.2701,
+        "excess_kurtosis": 14.2163,
+        "monthly_hit_rate": 0.6524,
+        "best_year": 0.31863,
+        "worst_year": -0.316,
+        "annualized_turnover": 1.2845,
+        "cost_drag_ann": 0.0022,
+        "information_ratio_vs_60_40": -0.3964,
+        "tracking_error_vs_60_40": 0.02803
+      },
+      "meridian_conformal_bl": {
+        "total_return": 4.70904,
+        "cagr": 0.09401,
+        "ann_volatility": 0.16343,
+        "sharpe": 0.5391,
+        "sortino": 0.7533,
+        "calmar": 0.2205,
+        "max_drawdown": -0.42631,
+        "max_drawdown_days": 638,
+        "var_95_daily": -0.01507,
+        "cvar_95_daily": -0.02484,
+        "ulcer_index": 8.2656,
+        "skewness": -0.2106,
+        "excess_kurtosis": 15.054,
+        "monthly_hit_rate": 0.6652,
+        "best_year": 0.32137,
+        "worst_year": -0.26553,
+        "annualized_turnover": 1.8112,
+        "cost_drag_ann": 0.00306,
+        "information_ratio_vs_60_40": -0.2873,
+        "tracking_error_vs_60_40": 0.05027
+      }
+    },
+    "dsr": {
+      "equal_weight": {
+        "observed_sharpe_ann": 0.5375,
+        "psr_vs_zero": 0.9906,
+        "dsr": 0.8552,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 9.5,
+        "n_trials": 6,
+        "skewness": -0.2815,
+        "kurtosis_pearson": 15.2646
+      },
+      "benchmark_60_40": {
+        "observed_sharpe_ann": 0.5375,
+        "psr_vs_zero": 0.9906,
+        "dsr": 0.8552,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 9.5,
+        "n_trials": 6,
+        "skewness": -0.2815,
+        "kurtosis_pearson": 15.2646
+      },
+      "min_variance_lw": {
+        "observed_sharpe_ann": 0.5297,
+        "psr_vs_zero": 0.9898,
+        "dsr": 0.8478,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 9.75,
+        "n_trials": 6,
+        "skewness": -0.1516,
+        "kurtosis_pearson": 19.5901
+      },
+      "hrp": {
+        "observed_sharpe_ann": 0.5179,
+        "psr_vs_zero": 0.9883,
+        "dsr": 0.8351,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 10.21,
+        "n_trials": 6,
+        "skewness": -0.2175,
+        "kurtosis_pearson": 17.5617
+      },
+      "meridian_hmm_hrp": {
+        "observed_sharpe_ann": 0.5183,
+        "psr_vs_zero": 0.9883,
+        "dsr": 0.8353,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 10.21,
+        "n_trials": 6,
+        "skewness": -0.2666,
+        "kurtosis_pearson": 17.2149
+      },
+      "meridian_conformal_bl": {
+        "observed_sharpe_ann": 0.5391,
+        "psr_vs_zero": 0.9909,
+        "dsr": 0.8571,
+        "expected_max_null_sharpe_ann": 0.2953,
+        "min_trl_years_95pct": 9.42,
+        "n_trials": 6,
+        "skewness": -0.2076,
+        "kurtosis_pearson": 18.0528
+      }
+    },
+    "bootstrap": {
+      "equal_weight": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1933,
+          1.0004
+        ],
+        "cagr_ci95": [
+          0.03324,
+          0.18676
+        ],
+        "max_drawdown_ci95": [
+          -0.62983,
+          -0.24226
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.0,
+          0.0
+        ],
+        "prob_beats_60_40_sharpe": 0.886,
+        "excess_sharpe_p_value": 0.228,
+        "statistically_significant_at_5pct": false
+      },
+      "benchmark_60_40": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1933,
+          1.0004
+        ],
+        "cagr_ci95": [
+          0.03324,
+          0.18676
+        ],
+        "max_drawdown_ci95": [
+          -0.62983,
+          -0.24226
+        ]
+      },
+      "min_variance_lw": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.189,
+          0.9469
+        ],
+        "cagr_ci95": [
+          0.03513,
+          0.14996
+        ],
+        "max_drawdown_ci95": [
+          -0.51758,
+          -0.18556
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.1749,
+          0.1549
+        ],
+        "prob_beats_60_40_sharpe": 0.496,
+        "excess_sharpe_p_value": 0.992,
+        "statistically_significant_at_5pct": false
+      },
+      "hrp": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1661,
+          0.9274
+        ],
+        "cagr_ci95": [
+          0.02872,
+          0.16461
+        ],
+        "max_drawdown_ci95": [
+          -0.59564,
+          -0.21363
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.0967,
+          0.0535
+        ],
+        "prob_beats_60_40_sharpe": 0.328,
+        "excess_sharpe_p_value": 0.656,
+        "statistically_significant_at_5pct": false
+      },
+      "meridian_hmm_hrp": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.1694,
+          0.9435
+        ],
+        "cagr_ci95": [
+          0.02809,
+          0.16913
+        ],
+        "max_drawdown_ci95": [
+          -0.60489,
+          -0.22068
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.0833,
+          0.0477
+        ],
+        "prob_beats_60_40_sharpe": 0.284,
+        "excess_sharpe_p_value": 0.568,
+        "statistically_significant_at_5pct": false
+      },
+      "meridian_conformal_bl": {
+        "n_boot": 500,
+        "avg_block_len": 21,
+        "sharpe_ci95": [
+          0.2055,
+          0.9488
+        ],
+        "cagr_ci95": [
+          0.03454,
+          0.15783
+        ],
+        "max_drawdown_ci95": [
+          -0.54958,
+          -0.20144
+        ],
+        "excess_sharpe_vs_60_40_ci95": [
+          -0.102,
+          0.1003
+        ],
+        "prob_beats_60_40_sharpe": 0.54,
+        "excess_sharpe_p_value": 0.92,
+        "statistically_significant_at_5pct": false
+      }
+    },
+    "ff5": {
+      "equal_weight": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00045,
+        "alpha_t_stat_hac": -0.061,
+        "alpha_p_value_hac": 0.9515,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9707,
+        "adj_r_squared": 0.9706,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.9434,
+            "t_stat": 137.923,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.061,
+            "t_stat": 7.518,
+            "p_value": 0.0
+          },
+          "HML": {
+            "beta": 0.0535,
+            "t_stat": 5.574,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": 0.0909,
+            "t_stat": 8.151,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.129,
+            "t_stat": 7.57,
+            "p_value": 0.0
+          }
+        }
+      },
+      "benchmark_60_40": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00045,
+        "alpha_t_stat_hac": -0.061,
+        "alpha_p_value_hac": 0.9515,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9707,
+        "adj_r_squared": 0.9706,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.9434,
+            "t_stat": 137.923,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.061,
+            "t_stat": 7.518,
+            "p_value": 0.0
+          },
+          "HML": {
+            "beta": 0.0535,
+            "t_stat": 5.574,
+            "p_value": 0.0
+          },
+          "RMW": {
+            "beta": 0.0909,
+            "t_stat": 8.151,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.129,
+            "t_stat": 7.57,
+            "p_value": 0.0
+          }
+        }
+      },
+      "min_variance_lw": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00553,
+        "alpha_t_stat_hac": -0.405,
+        "alpha_p_value_hac": 0.6856,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.8486,
+        "adj_r_squared": 0.8485,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.7518,
+            "t_stat": 50.365,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": -0.041,
+            "t_stat": -3.052,
+            "p_value": 0.0023
+          },
+          "HML": {
+            "beta": -0.0628,
+            "t_stat": -4.045,
+            "p_value": 0.0001
+          },
+          "RMW": {
+            "beta": 0.191,
+            "t_stat": 10.807,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.344,
+            "t_stat": 11.192,
+            "p_value": 0.0
+          }
+        }
+      },
+      "hrp": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00726,
+        "alpha_t_stat_hac": -0.762,
+        "alpha_p_value_hac": 0.4463,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9421,
+        "adj_r_squared": 0.942,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.8645,
+            "t_stat": 75.181,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0282,
+            "t_stat": 2.596,
+            "p_value": 0.0095
+          },
+          "HML": {
+            "beta": 0.0141,
+            "t_stat": 1.058,
+            "p_value": 0.29
+          },
+          "RMW": {
+            "beta": 0.1661,
+            "t_stat": 11.256,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.2102,
+            "t_stat": 8.279,
+            "p_value": 0.0
+          }
+        }
+      },
+      "meridian_hmm_hrp": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00687,
+        "alpha_t_stat_hac": -0.769,
+        "alpha_p_value_hac": 0.4418,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9505,
+        "adj_r_squared": 0.9504,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.8797,
+            "t_stat": 80.951,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0343,
+            "t_stat": 3.398,
+            "p_value": 0.0007
+          },
+          "HML": {
+            "beta": 0.0283,
+            "t_stat": 2.206,
+            "p_value": 0.0274
+          },
+          "RMW": {
+            "beta": 0.1586,
+            "t_stat": 11.541,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.1989,
+            "t_stat": 8.216,
+            "p_value": 0.0
+          }
+        }
+      },
+      "meridian_conformal_bl": {
+        "n_obs": 4886,
+        "sample_start": "2007-06-01",
+        "sample_end": "2026-10-30",
+        "alpha_annualized": -0.00419,
+        "alpha_t_stat_hac": -0.392,
+        "alpha_p_value_hac": 0.6952,
+        "alpha_significant_5pct": false,
+        "r_squared": 0.9169,
+        "adj_r_squared": 0.9168,
+        "factors": {
+          "Mkt-RF": {
+            "beta": 0.8154,
+            "t_stat": 64.026,
+            "p_value": 0.0
+          },
+          "SMB": {
+            "beta": 0.0121,
+            "t_stat": 0.978,
+            "p_value": 0.328
+          },
+          "HML": {
+            "beta": -0.0351,
+            "t_stat": -2.406,
+            "p_value": 0.0162
+          },
+          "RMW": {
+            "beta": 0.1592,
+            "t_stat": 10.212,
+            "p_value": 0.0
+          },
+          "CMA": {
+            "beta": 0.2899,
+            "t_stat": 10.438,
+            "p_value": 0.0
+          }
+        }
+      }
+    },
+    "conformal_audit": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.7982,
+      "n_evaluated_predictions": 2280,
+      "mean_annualized_half_width": 0.9068,
+      "mean_abs_error_ann": 0.5575,
+      "directional_hit_rate": 0.5461
+    },
+    "crisis_scorecard": [
+      {
+        "id": "gfc_2008",
+        "name": "2008 Global Financial Crisis",
+        "start": "2007-10-09",
+        "end": "2009-03-09",
+        "regime_type": "Deflationary Credit Crash",
+        "note": "Severe equity crash (-55% SPY); U.S. Treasuries acted as a strong flight-to-safety hedge.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.52387,
+            "max_drawdown": -0.52753,
+            "ann_volatility": 0.35907
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.52387,
+            "max_drawdown": -0.52753,
+            "ann_volatility": 0.35907
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.37637,
+            "max_drawdown": -0.37883,
+            "ann_volatility": 0.28365
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.47747,
+            "max_drawdown": -0.48101,
+            "ann_volatility": 0.3297
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.4814,
+            "max_drawdown": -0.48491,
+            "ann_volatility": 0.33579
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.42403,
+            "max_drawdown": -0.42631,
+            "ann_volatility": 0.29433
+          }
+        }
+      },
+      {
+        "id": "euro_2011",
+        "name": "2011 Euro Sovereign Debt & US Downgrade",
+        "start": "2011-04-29",
+        "end": "2011-10-03",
+        "regime_type": "Sovereign Stress",
+        "note": "Risk-off shock across global equities; Treasuries and Gold rallied strongly.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.19011,
+            "max_drawdown": -0.19524,
+            "ann_volatility": 0.27396
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.19011,
+            "max_drawdown": -0.19524,
+            "ann_volatility": 0.27396
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.07426,
+            "max_drawdown": -0.133,
+            "ann_volatility": 0.21443
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.15591,
+            "max_drawdown": -0.16621,
+            "ann_volatility": 0.25343
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.15382,
+            "max_drawdown": -0.16317,
+            "ann_volatility": 0.25282
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.1366,
+            "max_drawdown": -0.16687,
+            "ann_volatility": 0.24768
+          }
+        }
+      },
+      {
+        "id": "fed_2018",
+        "name": "2018 Q4 Fed Tightening Selloff",
+        "start": "2018-09-20",
+        "end": "2018-12-24",
+        "regime_type": "Policy Tightening",
+        "note": "Sharp Q4 equity correction (-19% SPY) before Federal Reserve pivot.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.17858,
+            "max_drawdown": -0.1847,
+            "ann_volatility": 0.18694
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.17858,
+            "max_drawdown": -0.1847,
+            "ann_volatility": 0.18694
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.14551,
+            "max_drawdown": -0.15177,
+            "ann_volatility": 0.15316
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.1549,
+            "max_drawdown": -0.161,
+            "ann_volatility": 0.17001
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.16486,
+            "max_drawdown": -0.1711,
+            "ann_volatility": 0.17533
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.1527,
+            "max_drawdown": -0.15908,
+            "ann_volatility": 0.16509
+          }
+        }
+      },
+      {
+        "id": "covid_2020",
+        "name": "2020 COVID-19 Liquidity Shock",
+        "start": "2020-02-19",
+        "end": "2020-03-23",
+        "regime_type": "Acute Liquidity Crash",
+        "note": "Fastest 34% equity drawdown in modern history; brief dash-for-cash hit even safe havens.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.36148,
+            "max_drawdown": -0.36548,
+            "ann_volatility": 0.75665
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.36148,
+            "max_drawdown": -0.36548,
+            "ann_volatility": 0.75665
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.30345,
+            "max_drawdown": -0.30357,
+            "ann_volatility": 0.70368
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.33823,
+            "max_drawdown": -0.33987,
+            "ann_volatility": 0.73534
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.34966,
+            "max_drawdown": -0.35231,
+            "ann_volatility": 0.74558
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.33439,
+            "max_drawdown": -0.33602,
+            "ann_volatility": 0.72449
+          }
+        }
+      },
+      {
+        "id": "inflation_2022",
+        "name": "2022 Inflation & Dual Stock-Bond Shock",
+        "start": "2022-01-03",
+        "end": "2022-10-12",
+        "regime_type": "Inflationary Rate Surge",
+        "note": "Classic 60/40 failure: equities and long Treasuries fell simultaneously as stock-bond correlation flipped positive.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": -0.15989,
+            "max_drawdown": -0.17924,
+            "ann_volatility": 0.224
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": -0.15989,
+            "max_drawdown": -0.17924,
+            "ann_volatility": 0.224
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": -0.14008,
+            "max_drawdown": -0.16385,
+            "ann_volatility": 0.17607
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": -0.16119,
+            "max_drawdown": -0.17022,
+            "ann_volatility": 0.19304
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": -0.16151,
+            "max_drawdown": -0.17079,
+            "ann_volatility": 0.19944
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": -0.14995,
+            "max_drawdown": -0.16102,
+            "ann_volatility": 0.18138
+          }
+        }
+      },
+      {
+        "id": "ai_expansion_2023_2026",
+        "name": "2023\u20132026 Post-Inflation & AI Expansion",
+        "start": "2023-01-03",
+        "end": "2026-12-10",
+        "regime_type": "Concentration Bull Market",
+        "note": "Strong U.S. mega-cap equity rally under elevated T-bill yields; defensive diversified strategies typically lag concentrated equities here.",
+        "strategies": {
+          "equal_weight": {
+            "name": "Equal Weight (1/N)",
+            "total_return": 0.83242,
+            "max_drawdown": -0.1633,
+            "ann_volatility": 0.13394
+          },
+          "benchmark_60_40": {
+            "name": "Classic 60/40 Benchmark",
+            "total_return": 0.83242,
+            "max_drawdown": -0.1633,
+            "ann_volatility": 0.13394
+          },
+          "min_variance_lw": {
+            "name": "Min-Variance (Ledoit-Wolf)",
+            "total_return": 0.36459,
+            "max_drawdown": -0.12183,
+            "ann_volatility": 0.10712
+          },
+          "hrp": {
+            "name": "Hierarchical Risk Parity (HRP)",
+            "total_return": 0.55265,
+            "max_drawdown": -0.13312,
+            "ann_volatility": 0.11383
+          },
+          "meridian_hmm_hrp": {
+            "name": "Meridian Regime-HMM HRP",
+            "total_return": 0.60894,
+            "max_drawdown": -0.1259,
+            "ann_volatility": 0.11468
+          },
+          "meridian_conformal_bl": {
+            "name": "Meridian Conformal Black-Litterman",
+            "total_return": 0.56357,
+            "max_drawdown": -0.13045,
+            "ann_volatility": 0.11305
+          }
+        }
+      }
+    ],
+    "regime_correlations": {
+      "tickers": [
+        "NoDur",
+        "Durbl",
+        "Manuf",
+        "Enrgy",
+        "HiTec",
+        "Telcm",
+        "Shops",
+        "Hlth",
+        "Utils",
+        "Other"
+      ],
+      "regimes": {
+        "0": {
+          "name": "Calm Expansion",
+          "days": 2258,
+          "share_pct": 0.4621,
+          "avg_pairwise_corr": 0.4823,
+          "matrix": [
+            [
+              1.0,
+              0.297,
+              0.539,
+              0.347,
+              0.335,
+              0.52,
+              0.539,
+              0.521,
+              0.548,
+              0.517
+            ],
+            [
+              0.297,
+              1.0,
+              0.591,
+              0.308,
+              0.576,
+              0.411,
+              0.513,
+              0.339,
+              0.209,
+              0.565
+            ],
+            [
+              0.539,
+              0.591,
+              1.0,
+              0.517,
+              0.709,
+              0.588,
+              0.68,
+              0.577,
+              0.443,
+              0.811
+            ],
+            [
+              0.347,
+              0.308,
+              0.517,
+              1.0,
+              0.323,
+              0.356,
+              0.336,
+              0.308,
+              0.345,
+              0.528
+            ],
+            [
+              0.335,
+              0.576,
+              0.709,
+              0.323,
+              1.0,
+              0.446,
+              0.675,
+              0.517,
+              0.247,
+              0.655
+            ],
+            [
+              0.52,
+              0.411,
+              0.588,
+              0.356,
+              0.446,
+              1.0,
+              0.53,
+              0.465,
+              0.435,
+              0.599
+            ],
+            [
+              0.539,
+              0.513,
+              0.68,
+              0.336,
+              0.675,
+              0.53,
+              1.0,
+              0.565,
+              0.342,
+              0.698
+            ],
+            [
+              0.521,
+              0.339,
+              0.577,
+              0.308,
+              0.517,
+              0.465,
+              0.565,
+              1.0,
+              0.372,
+              0.598
+            ],
+            [
+              0.548,
+              0.209,
+              0.443,
+              0.345,
+              0.247,
+              0.435,
+              0.342,
+              0.372,
+              1.0,
+              0.363
+            ],
+            [
+              0.517,
+              0.565,
+              0.811,
+              0.528,
+              0.655,
+              0.599,
+              0.698,
+              0.598,
+              0.363,
+              1.0
+            ]
+          ]
+        },
+        "1": {
+          "name": "Transitional / Inflationary",
+          "days": 1526,
+          "share_pct": 0.3123,
+          "avg_pairwise_corr": 0.65,
+          "matrix": [
+            [
+              1.0,
+              0.489,
+              0.728,
+              0.549,
+              0.58,
+              0.698,
+              0.708,
+              0.713,
+              0.696,
+              0.708
+            ],
+            [
+              0.489,
+              1.0,
+              0.733,
+              0.469,
+              0.736,
+              0.566,
+              0.68,
+              0.5,
+              0.445,
+              0.703
+            ],
+            [
+              0.728,
+              0.733,
+              1.0,
+              0.681,
+              0.824,
+              0.733,
+              0.79,
+              0.668,
+              0.663,
+              0.867
+            ],
+            [
+              0.549,
+              0.469,
+              0.681,
+              1.0,
+              0.533,
+              0.566,
+              0.51,
+              0.494,
+              0.578,
+              0.656
+            ],
+            [
+              0.58,
+              0.736,
+              0.824,
+              0.533,
+              1.0,
+              0.659,
+              0.814,
+              0.626,
+              0.525,
+              0.774
+            ],
+            [
+              0.698,
+              0.566,
+              0.733,
+              0.566,
+              0.659,
+              1.0,
+              0.69,
+              0.625,
+              0.61,
+              0.757
+            ],
+            [
+              0.708,
+              0.68,
+              0.79,
+              0.51,
+              0.814,
+              0.69,
+              1.0,
+              0.683,
+              0.576,
+              0.777
+            ],
+            [
+              0.713,
+              0.5,
+              0.668,
+              0.494,
+              0.626,
+              0.625,
+              0.683,
+              1.0,
+              0.575,
+              0.681
+            ],
+            [
+              0.696,
+              0.445,
+              0.663,
+              0.578,
+              0.525,
+              0.61,
+              0.576,
+              0.575,
+              1.0,
+              0.617
+            ],
+            [
+              0.708,
+              0.703,
+              0.867,
+              0.656,
+              0.774,
+              0.757,
+              0.777,
+              0.681,
+              0.617,
+              1.0
+            ]
+          ]
+        },
+        "2": {
+          "name": "Crisis / Stress",
+          "days": 1102,
+          "share_pct": 0.2255,
+          "avg_pairwise_corr": 0.7795,
+          "matrix": [
+            [
+              1.0,
+              0.666,
+              0.902,
+              0.71,
+              0.797,
+              0.865,
+              0.828,
+              0.852,
+              0.851,
+              0.846
+            ],
+            [
+              0.666,
+              1.0,
+              0.764,
+              0.572,
+              0.803,
+              0.674,
+              0.776,
+              0.684,
+              0.556,
+              0.76
+            ],
+            [
+              0.902,
+              0.764,
+              1.0,
+              0.807,
+              0.872,
+              0.879,
+              0.86,
+              0.853,
+              0.819,
+              0.919
+            ],
+            [
+              0.71,
+              0.572,
+              0.807,
+              1.0,
+              0.648,
+              0.718,
+              0.612,
+              0.658,
+              0.714,
+              0.734
+            ],
+            [
+              0.797,
+              0.803,
+              0.872,
+              0.648,
+              1.0,
+              0.804,
+              0.901,
+              0.845,
+              0.691,
+              0.83
+            ],
+            [
+              0.865,
+              0.674,
+              0.879,
+              0.718,
+              0.804,
+              1.0,
+              0.82,
+              0.821,
+              0.798,
+              0.864
+            ],
+            [
+              0.828,
+              0.776,
+              0.86,
+              0.612,
+              0.901,
+              0.82,
+              1.0,
+              0.828,
+              0.696,
+              0.85
+            ],
+            [
+              0.852,
+              0.684,
+              0.853,
+              0.658,
+              0.845,
+              0.821,
+              0.828,
+              1.0,
+              0.778,
+              0.81
+            ],
+            [
+              0.851,
+              0.556,
+              0.819,
+              0.714,
+              0.691,
+              0.798,
+              0.696,
+              0.778,
+              1.0,
+              0.74
+            ],
+            [
+              0.846,
+              0.76,
+              0.919,
+              0.734,
+              0.83,
+              0.864,
+              0.85,
+              0.81,
+              0.74,
+              1.0
+            ]
+          ]
+        }
+      }
+    },
+    "cscv_pbo": null,
+    "cost_sensitivity": null
+  },
+  "synthetic_overfitting_trap": {
+    "seed": 7,
+    "n_variants_searched": 36,
+    "split_date": "2017-04-13",
+    "naive_winner": {
+      "label": "Mom-126d Top-1 Reb-5d",
+      "lookback": 126,
+      "top_k": 1,
+      "rebal": 5,
+      "in_sample_sharpe": 0.7706,
+      "out_of_sample_sharpe": -0.2496,
+      "sharpe_collapse": 1.0202,
+      "dsr_after_36_trials": 0.3651,
+      "expected_max_null_sharpe": 0.916
+    },
+    "cscv_pbo": {
+      "pbo": 0.7738,
+      "prob_oos_loss": 0.6764,
+      "n_combinations": 924,
+      "n_blocks": 12,
+      "n_variants": 36,
+      "median_is_sharpe": 0.4858,
+      "median_oos_sharpe": -0.1584,
+      "median_degradation": 0.6414,
+      "logit_histogram": [
+        {
+          "bin_center": -3.0,
+          "count": 48
+        },
+        {
+          "bin_center": -2.6,
+          "count": 65
+        },
+        {
+          "bin_center": -2.2,
+          "count": 46
+        },
+        {
+          "bin_center": -1.8,
+          "count": 134
+        },
+        {
+          "bin_center": -1.4,
+          "count": 86
+        },
+        {
+          "bin_center": -1.0,
+          "count": 93
+        },
+        {
+          "bin_center": -0.6,
+          "count": 71
+        },
+        {
+          "bin_center": -0.2,
+          "count": 83
+        },
+        {
+          "bin_center": 0.2,
+          "count": 81
+        },
+        {
+          "bin_center": 0.6,
+          "count": 58
+        },
+        {
+          "bin_center": 1.0,
+          "count": 40
+        },
+        {
+          "bin_center": 1.4,
+          "count": 21
+        },
+        {
+          "bin_center": 1.8,
+          "count": 7
+        },
+        {
+          "bin_center": 2.2,
+          "count": 1
+        },
+        {
+          "bin_center": 2.6,
+          "count": 1
+        },
+        {
+          "bin_center": 3.0,
+          "count": 0
+        }
+      ],
+      "is_vs_oos_scatter": [
+        {
+          "is_sharpe": 0.759,
+          "oos_sharpe": -0.234
+        },
+        {
+          "is_sharpe": 0.172,
+          "oos_sharpe": 0.401
+        },
+        {
+          "is_sharpe": -0.158,
+          "oos_sharpe": 0.416
+        },
+        {
+          "is_sharpe": 0.096,
+          "oos_sharpe": 0.438
+        },
+        {
+          "is_sharpe": 0.481,
+          "oos_sharpe": -0.348
+        },
+        {
+          "is_sharpe": 0.17,
+          "oos_sharpe": 0.063
+        },
+        {
+          "is_sharpe": 0.111,
+          "oos_sharpe": 0.443
+        },
+        {
+          "is_sharpe": 0.141,
+          "oos_sharpe": -0.142
+        },
+        {
+          "is_sharpe": 0.392,
+          "oos_sharpe": -0.732
+        },
+        {
+          "is_sharpe": 0.341,
+          "oos_sharpe": -0.143
+        },
+        {
+          "is_sharpe": -0.291,
+          "oos_sharpe": 0.29
+        },
+        {
+          "is_sharpe": 0.314,
+          "oos_sharpe": -0.606
+        },
+        {
+          "is_sharpe": 0.457,
+          "oos_sharpe": -0.294
+        },
+        {
+          "is_sharpe": 0.137,
+          "oos_sharpe": 0.099
+        },
+        {
+          "is_sharpe": 0.21,
+          "oos_sharpe": 0.365
+        },
+        {
+          "is_sharpe": 0.112,
+          "oos_sharpe": -0.107
+        },
+        {
+          "is_sharpe": 0.532,
+          "oos_sharpe": -0.858
+        },
+        {
+          "is_sharpe": 0.379,
+          "oos_sharpe": 0.186
+        },
+        {
+          "is_sharpe": -0.22,
+          "oos_sharpe": 0.474
+        },
+        {
+          "is_sharpe": 0.46,
+          "oos_sharpe": -0.729
+        },
+        {
+          "is_sharpe": 0.299,
+          "oos_sharpe": -0.106
+        },
+        {
+          "is_sharpe": 0.574,
+          "oos_sharpe": -0.121
+        },
+        {
+          "is_sharpe": 0.524,
+          "oos_sharpe": -0.34
+        },
+        {
+          "is_sharpe": 0.061,
+          "oos_sharpe": 0.242
+        },
+        {
+          "is_sharpe": 0.382,
+          "oos_sharpe": 0.184
+        },
+        {
+          "is_sharpe": 0.243,
+          "oos_sharpe": -0.237
+        },
+        {
+          "is_sharpe": 0.484,
+          "oos_sharpe": -0.56
+        },
+        {
+          "is_sharpe": 0.521,
+          "oos_sharpe": -0.263
+        },
+        {
+          "is_sharpe": -0.005,
+          "oos_sharpe": 0.021
+        },
+        {
+          "is_sharpe": -0.088,
+          "oos_sharpe": 0.105
+        },
+        {
+          "is_sharpe": 0.854,
+          "oos_sharpe": -0.771
+        },
+        {
+          "is_sharpe": 0.563,
+          "oos_sharpe": -0.337
+        },
+        {
+          "is_sharpe": 0.729,
+          "oos_sharpe": -0.129
+        },
+        {
+          "is_sharpe": 0.502,
+          "oos_sharpe": -0.297
+        },
+        {
+          "is_sharpe": 0.804,
+          "oos_sharpe": -0.318
+        },
+        {
+          "is_sharpe": 0.905,
+          "oos_sharpe": -0.394
+        },
+        {
+          "is_sharpe": 0.169,
+          "oos_sharpe": 0.384
+        },
+        {
+          "is_sharpe": 0.619,
+          "oos_sharpe": -0.056
+        },
+        {
+          "is_sharpe": 0.691,
+          "oos_sharpe": -0.591
+        },
+        {
+          "is_sharpe": 0.85,
+          "oos_sharpe": -0.542
+        },
+        {
+          "is_sharpe": 0.874,
+          "oos_sharpe": -0.449
+        },
+        {
+          "is_sharpe": 0.43,
+          "oos_sharpe": -0.199
+        },
+        {
+          "is_sharpe": 0.7,
+          "oos_sharpe": -0.291
+        },
+        {
+          "is_sharpe": 0.492,
+          "oos_sharpe": -0.189
+        },
+        {
+          "is_sharpe": 0.752,
+          "oos_sharpe": -0.714
+        },
+        {
+          "is_sharpe": 0.893,
+          "oos_sharpe": -0.59
+        },
+        {
+          "is_sharpe": 0.29,
+          "oos_sharpe": -0.16
+        },
+        {
+          "is_sharpe": 0.258,
+          "oos_sharpe": -0.122
+        },
+        {
+          "is_sharpe": 0.684,
+          "oos_sharpe": -0.553
+        },
+        {
+          "is_sharpe": 0.961,
+          "oos_sharpe": -0.718
+        },
+        {
+          "is_sharpe": 0.918,
+          "oos_sharpe": -0.491
+        },
+        {
+          "is_sharpe": 0.403,
+          "oos_sharpe": -0.157
+        },
+        {
+          "is_sharpe": 0.808,
+          "oos_sharpe": -0.315
+        },
+        {
+          "is_sharpe": 0.44,
+          "oos_sharpe": -0.209
+        },
+        {
+          "is_sharpe": 0.913,
+          "oos_sharpe": -0.916
+        },
+        {
+          "is_sharpe": 0.922,
+          "oos_sharpe": -0.608
+        },
+        {
+          "is_sharpe": 0.464,
+          "oos_sharpe": -0.342
+        },
+        {
+          "is_sharpe": 0.435,
+          "oos_sharpe": -0.301
+        },
+        {
+          "is_sharpe": 0.566,
+          "oos_sharpe": -0.41
+        },
+        {
+          "is_sharpe": 0.886,
+          "oos_sharpe": -0.948
+        },
+        {
+          "is_sharpe": 0.918,
+          "oos_sharpe": -0.76
+        },
+        {
+          "is_sharpe": 0.531,
+          "oos_sharpe": -0.281
+        },
+        {
+          "is_sharpe": 0.48,
+          "oos_sharpe": -0.298
+        },
+        {
+          "is_sharpe": 0.562,
+          "oos_sharpe": -0.58
+        },
+        {
+          "is_sharpe": 0.469,
+          "oos_sharpe": -0.336
+        },
+        {
+          "is_sharpe": 0.832,
+          "oos_sharpe": -0.666
+        },
+        {
+          "is_sharpe": 0.479,
+          "oos_sharpe": -0.001
+        },
+        {
+          "is_sharpe": 0.166,
+          "oos_sharpe": 0.123
+        },
+        {
+          "is_sharpe": 0.437,
+          "oos_sharpe": 0.157
+        },
+        {
+          "is_sharpe": 0.102,
+          "oos_sharpe": 0.461
+        },
+        {
+          "is_sharpe": 0.592,
+          "oos_sharpe": -0.095
+        },
+        {
+          "is_sharpe": 0.642,
+          "oos_sharpe": -0.072
+        },
+        {
+          "is_sharpe": -0.176,
+          "oos_sharpe": 0.639
+        },
+        {
+          "is_sharpe": 0.406,
+          "oos_sharpe": 0.12
+        },
+        {
+          "is_sharpe": 0.251,
+          "oos_sharpe": 0.243
+        },
+        {
+          "is_sharpe": 0.693,
+          "oos_sharpe": -0.306
+        },
+        {
+          "is_sharpe": 0.623,
+          "oos_sharpe": -0.099
+        },
+        {
+          "is_sharpe": -0.096,
+          "oos_sharpe": 0.392
+        },
+        {
+          "is_sharpe": 0.531,
+          "oos_sharpe": -0.043
+        },
+        {
+          "is_sharpe": 0.182,
+          "oos_sharpe": -0.176
+        },
+        {
+          "is_sharpe": 0.424,
+          "oos_sharpe": -0.498
+        },
+        {
+          "is_sharpe": 0.411,
+          "oos_sharpe": -0.158
+        },
+        {
+          "is_sharpe": -0.064,
+          "oos_sharpe": 0.085
+        },
+        {
+          "is_sharpe": -0.147,
+          "oos_sharpe": 0.168
+        },
+        {
+          "is_sharpe": 0.372,
+          "oos_sharpe": 0.197
+        },
+        {
+          "is_sharpe": 0.751,
+          "oos_sharpe": -0.309
+        },
+        {
+          "is_sharpe": 0.667,
+          "oos_sharpe": -0.143
+        },
+        {
+          "is_sharpe": -0.023,
+          "oos_sharpe": 0.323
+        },
+        {
+          "is_sharpe": 0.571,
+          "oos_sharpe": 0.002
+        },
+        {
+          "is_sharpe": 0.152,
+          "oos_sharpe": -0.142
+        },
+        {
+          "is_sharpe": 0.524,
+          "oos_sharpe": -0.618
+        },
+        {
+          "is_sharpe": 0.436,
+          "oos_sharpe": -0.178
+        },
+        {
+          "is_sharpe": 0.058,
+          "oos_sharpe": 0.477
+        },
+        {
+          "is_sharpe": -0.109,
+          "oos_sharpe": 0.001
+        },
+        {
+          "is_sharpe": 0.257,
+          "oos_sharpe": -0.271
+        },
+        {
+          "is_sharpe": 0.512,
+          "oos_sharpe": -0.664
+        },
+        {
+          "is_sharpe": 0.466,
+          "oos_sharpe": -0.27
+        },
+        {
+          "is_sharpe": 0.249,
+          "oos_sharpe": 0.33
+        },
+        {
+          "is_sharpe": 0.072,
+          "oos_sharpe": 0.243
+        },
+        {
+          "is_sharpe": 0.456,
+          "oos_sharpe": -0.445
+        },
+        {
+          "is_sharpe": 0.381,
+          "oos_sharpe": -0.354
+        },
+        {
+          "is_sharpe": 0.44,
+          "oos_sharpe": -0.405
+        },
+        {
+          "is_sharpe": 0.68,
+          "oos_sharpe": -0.158
+        },
+        {
+          "is_sharpe": 1.068,
+          "oos_sharpe": -0.691
+        },
+        {
+          "is_sharpe": 1.172,
+          "oos_sharpe": -0.757
+        },
+        {
+          "is_sharpe": 0.497,
+          "oos_sharpe": 0.096
+        },
+        {
+          "is_sharpe": 0.912,
+          "oos_sharpe": -0.456
+        },
+        {
+          "is_sharpe": 0.449,
+          "oos_sharpe": -0.138
+        },
+        {
+          "is_sharpe": 0.744,
+          "oos_sharpe": -0.291
+        },
+        {
+          "is_sharpe": 0.86,
+          "oos_sharpe": -0.224
+        },
+        {
+          "is_sharpe": 0.487,
+          "oos_sharpe": -0.074
+        },
+        {
+          "is_sharpe": 0.323,
+          "oos_sharpe": 0.251
+        },
+        {
+          "is_sharpe": 0.558,
+          "oos_sharpe": -0.008
+        },
+        {
+          "is_sharpe": 0.83,
+          "oos_sharpe": -0.545
+        },
+        {
+          "is_sharpe": 0.823,
+          "oos_sharpe": -0.258
+        },
+        {
+          "is_sharpe": 0.618,
+          "oos_sharpe": -0.335
+        },
+        {
+          "is_sharpe": 0.372,
+          "oos_sharpe": -0.055
+        },
+        {
+          "is_sharpe": 0.444,
+          "oos_sharpe": -0.14
+        },
+        {
+          "is_sharpe": 0.38,
+          "oos_sharpe": -0.065
+        },
+        {
+          "is_sharpe": 0.794,
+          "oos_sharpe": -0.481
+        },
+        {
+          "is_sharpe": 0.682,
+          "oos_sharpe": -0.15
+        },
+        {
+          "is_sharpe": 0.846,
+          "oos_sharpe": -0.584
+        },
+        {
+          "is_sharpe": 0.942,
+          "oos_sharpe": -0.796
+        },
+        {
+          "is_sharpe": 0.724,
+          "oos_sharpe": -0.441
+        },
+        {
+          "is_sharpe": 0.491,
+          "oos_sharpe": 0.085
+        },
+        {
+          "is_sharpe": 0.516,
+          "oos_sharpe": -0.502
+        },
+        {
+          "is_sharpe": 0.408,
+          "oos_sharpe": -0.374
+        },
+        {
+          "is_sharpe": 0.784,
+          "oos_sharpe": -0.207
+        },
+        {
+          "is_sharpe": 0.589,
+          "oos_sharpe": -0.439
+        },
+        {
+          "is_sharpe": 0.463,
+          "oos_sharpe": -0.258
+        },
+        {
+          "is_sharpe": 0.768,
+          "oos_sharpe": -0.499
+        },
+        {
+          "is_sharpe": 0.604,
+          "oos_sharpe": -0.634
+        }
+      ]
+    },
+    "curve": [
+      {
+        "date": "2011-12-22",
+        "naive_winner": 103.09,
+        "equal_weight": 101.15,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-01-16",
+        "naive_winner": 98.96,
+        "equal_weight": 100.61,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-02-08",
+        "naive_winner": 100.19,
+        "equal_weight": 101.75,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-03-02",
+        "naive_winner": 111.3,
+        "equal_weight": 107.55,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-03-27",
+        "naive_winner": 105.24,
+        "equal_weight": 105.26,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-04-19",
+        "naive_winner": 97.49,
+        "equal_weight": 104.75,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-05-14",
+        "naive_winner": 101.38,
+        "equal_weight": 106.9,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-06-06",
+        "naive_winner": 93.79,
+        "equal_weight": 105.88,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-06-29",
+        "naive_winner": 98.26,
+        "equal_weight": 104.9,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-07-24",
+        "naive_winner": 98.75,
+        "equal_weight": 103.13,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-08-16",
+        "naive_winner": 97.65,
+        "equal_weight": 101.06,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-09-10",
+        "naive_winner": 97.11,
+        "equal_weight": 101.16,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-10-03",
+        "naive_winner": 99.95,
+        "equal_weight": 102.64,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-10-26",
+        "naive_winner": 98.05,
+        "equal_weight": 105.21,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-11-20",
+        "naive_winner": 95.81,
+        "equal_weight": 105.94,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2012-12-13",
+        "naive_winner": 92.97,
+        "equal_weight": 105.28,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-01-07",
+        "naive_winner": 91.82,
+        "equal_weight": 106.73,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-01-30",
+        "naive_winner": 84.11,
+        "equal_weight": 99.34,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-02-22",
+        "naive_winner": 87.31,
+        "equal_weight": 100.74,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-03-19",
+        "naive_winner": 83.76,
+        "equal_weight": 97.96,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-04-11",
+        "naive_winner": 83.66,
+        "equal_weight": 94.7,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-05-06",
+        "naive_winner": 83.89,
+        "equal_weight": 93.21,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-05-29",
+        "naive_winner": 83.91,
+        "equal_weight": 89.92,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-06-21",
+        "naive_winner": 83.38,
+        "equal_weight": 94.43,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-07-16",
+        "naive_winner": 79.84,
+        "equal_weight": 92.59,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-08-08",
+        "naive_winner": 77.26,
+        "equal_weight": 90.68,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-09-02",
+        "naive_winner": 73.58,
+        "equal_weight": 89.35,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-09-25",
+        "naive_winner": 73.95,
+        "equal_weight": 90.05,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-10-18",
+        "naive_winner": 75.92,
+        "equal_weight": 91.72,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-11-12",
+        "naive_winner": 73.34,
+        "equal_weight": 93.59,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-12-05",
+        "naive_winner": 76.76,
+        "equal_weight": 96.53,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2013-12-30",
+        "naive_winner": 76.3,
+        "equal_weight": 94.6,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-01-22",
+        "naive_winner": 74.93,
+        "equal_weight": 93.82,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-02-14",
+        "naive_winner": 72.39,
+        "equal_weight": 91.56,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-03-11",
+        "naive_winner": 73.42,
+        "equal_weight": 85.4,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-04-03",
+        "naive_winner": 78.7,
+        "equal_weight": 85.64,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-04-28",
+        "naive_winner": 82.89,
+        "equal_weight": 87.26,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-05-21",
+        "naive_winner": 87.44,
+        "equal_weight": 89.71,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-06-13",
+        "naive_winner": 90.28,
+        "equal_weight": 92.66,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-07-08",
+        "naive_winner": 92.23,
+        "equal_weight": 92.67,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-07-31",
+        "naive_winner": 96.1,
+        "equal_weight": 91.24,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-08-25",
+        "naive_winner": 98.48,
+        "equal_weight": 89.61,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-09-17",
+        "naive_winner": 97.63,
+        "equal_weight": 93.32,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-10-10",
+        "naive_winner": 93.47,
+        "equal_weight": 89.34,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-11-04",
+        "naive_winner": 95.5,
+        "equal_weight": 89.26,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-11-27",
+        "naive_winner": 92.71,
+        "equal_weight": 86.59,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2014-12-22",
+        "naive_winner": 98.31,
+        "equal_weight": 88.93,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-01-14",
+        "naive_winner": 100.07,
+        "equal_weight": 90.19,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-02-06",
+        "naive_winner": 99.39,
+        "equal_weight": 87.6,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-03-03",
+        "naive_winner": 100.14,
+        "equal_weight": 86.9,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-03-26",
+        "naive_winner": 101.61,
+        "equal_weight": 89.98,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-04-20",
+        "naive_winner": 102.63,
+        "equal_weight": 90.09,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-05-13",
+        "naive_winner": 104.12,
+        "equal_weight": 91.39,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-06-05",
+        "naive_winner": 114.06,
+        "equal_weight": 96.49,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-06-30",
+        "naive_winner": 121.87,
+        "equal_weight": 98.43,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-07-23",
+        "naive_winner": 119.51,
+        "equal_weight": 96.71,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-08-17",
+        "naive_winner": 120.51,
+        "equal_weight": 96.1,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-09-09",
+        "naive_winner": 121.28,
+        "equal_weight": 97.39,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-10-02",
+        "naive_winner": 118.96,
+        "equal_weight": 96.41,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-10-27",
+        "naive_winner": 116.27,
+        "equal_weight": 97.91,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-11-19",
+        "naive_winner": 118.43,
+        "equal_weight": 96.71,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2015-12-14",
+        "naive_winner": 123.21,
+        "equal_weight": 102.79,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-01-06",
+        "naive_winner": 117.54,
+        "equal_weight": 104.11,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-01-29",
+        "naive_winner": 133.85,
+        "equal_weight": 108.62,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-02-23",
+        "naive_winner": 143.07,
+        "equal_weight": 109.32,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-03-17",
+        "naive_winner": 143.31,
+        "equal_weight": 108.78,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-04-11",
+        "naive_winner": 145.16,
+        "equal_weight": 108.78,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-05-04",
+        "naive_winner": 160.59,
+        "equal_weight": 114.4,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-05-27",
+        "naive_winner": 164.93,
+        "equal_weight": 114.24,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-06-21",
+        "naive_winner": 205.97,
+        "equal_weight": 127.42,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-07-14",
+        "naive_winner": 212.42,
+        "equal_weight": 127.22,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-08-08",
+        "naive_winner": 214.95,
+        "equal_weight": 130.27,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-08-31",
+        "naive_winner": 194.14,
+        "equal_weight": 121.97,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-09-23",
+        "naive_winner": 201.41,
+        "equal_weight": 127.17,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-10-18",
+        "naive_winner": 198.3,
+        "equal_weight": 124.81,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-11-10",
+        "naive_winner": 213.29,
+        "equal_weight": 129.66,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-12-05",
+        "naive_winner": 210.76,
+        "equal_weight": 131.02,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2016-12-28",
+        "naive_winner": 210.33,
+        "equal_weight": 134.46,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2017-01-20",
+        "naive_winner": 213.02,
+        "equal_weight": 135.98,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2017-02-14",
+        "naive_winner": 216.27,
+        "equal_weight": 133.96,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2017-03-09",
+        "naive_winner": 206.2,
+        "equal_weight": 126.41,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2017-04-03",
+        "naive_winner": 217.04,
+        "equal_weight": 116.32,
+        "phase": "In-Sample"
+      },
+      {
+        "date": "2017-04-26",
+        "naive_winner": 206.74,
+        "equal_weight": 115.19,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-05-19",
+        "naive_winner": 205.12,
+        "equal_weight": 111.8,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-06-13",
+        "naive_winner": 205.76,
+        "equal_weight": 110.9,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-07-06",
+        "naive_winner": 198.66,
+        "equal_weight": 110.25,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-07-31",
+        "naive_winner": 210.82,
+        "equal_weight": 115.08,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-08-23",
+        "naive_winner": 204.83,
+        "equal_weight": 119.51,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-09-15",
+        "naive_winner": 197.37,
+        "equal_weight": 116.63,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-10-10",
+        "naive_winner": 176.89,
+        "equal_weight": 114.07,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-11-02",
+        "naive_winner": 175.18,
+        "equal_weight": 115.69,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-11-27",
+        "naive_winner": 165.88,
+        "equal_weight": 114.94,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2017-12-20",
+        "naive_winner": 158.63,
+        "equal_weight": 112.83,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-01-12",
+        "naive_winner": 155.42,
+        "equal_weight": 112.12,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-02-06",
+        "naive_winner": 155.09,
+        "equal_weight": 114.23,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-03-01",
+        "naive_winner": 161.57,
+        "equal_weight": 116.17,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-03-26",
+        "naive_winner": 159.19,
+        "equal_weight": 116.85,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-04-18",
+        "naive_winner": 152.5,
+        "equal_weight": 117.27,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-05-11",
+        "naive_winner": 157.54,
+        "equal_weight": 115.75,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-06-05",
+        "naive_winner": 154.55,
+        "equal_weight": 120.06,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-06-28",
+        "naive_winner": 159.24,
+        "equal_weight": 121.02,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-07-23",
+        "naive_winner": 158.92,
+        "equal_weight": 119.68,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-08-15",
+        "naive_winner": 160.96,
+        "equal_weight": 119.85,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-09-07",
+        "naive_winner": 167.68,
+        "equal_weight": 120.88,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-10-02",
+        "naive_winner": 160.33,
+        "equal_weight": 120.1,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-10-25",
+        "naive_winner": 153.28,
+        "equal_weight": 124.73,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-11-19",
+        "naive_winner": 161.15,
+        "equal_weight": 129.84,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2018-12-12",
+        "naive_winner": 152.94,
+        "equal_weight": 124.34,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-01-04",
+        "naive_winner": 146.58,
+        "equal_weight": 120.87,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-01-29",
+        "naive_winner": 143.26,
+        "equal_weight": 119.13,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-02-21",
+        "naive_winner": 144.93,
+        "equal_weight": 119.92,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-03-18",
+        "naive_winner": 149.34,
+        "equal_weight": 121.19,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-04-10",
+        "naive_winner": 149.63,
+        "equal_weight": 120.8,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-05-03",
+        "naive_winner": 161.16,
+        "equal_weight": 121.48,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-05-28",
+        "naive_winner": 162.41,
+        "equal_weight": 120.59,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-06-20",
+        "naive_winner": 159.73,
+        "equal_weight": 120.74,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-07-15",
+        "naive_winner": 167.91,
+        "equal_weight": 121.87,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-08-07",
+        "naive_winner": 167.28,
+        "equal_weight": 121.49,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-08-30",
+        "naive_winner": 163.56,
+        "equal_weight": 121.69,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-09-24",
+        "naive_winner": 159.23,
+        "equal_weight": 121.33,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-10-17",
+        "naive_winner": 154.19,
+        "equal_weight": 121.39,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-11-11",
+        "naive_winner": 154.57,
+        "equal_weight": 123.17,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-12-04",
+        "naive_winner": 146.21,
+        "equal_weight": 122.09,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2019-12-27",
+        "naive_winner": 147.92,
+        "equal_weight": 123.48,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-01-21",
+        "naive_winner": 152.24,
+        "equal_weight": 123.75,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-02-13",
+        "naive_winner": 142.68,
+        "equal_weight": 120.34,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-03-09",
+        "naive_winner": 137.94,
+        "equal_weight": 119.26,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-04-01",
+        "naive_winner": 140.37,
+        "equal_weight": 119.06,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-04-24",
+        "naive_winner": 148.9,
+        "equal_weight": 120.04,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-05-19",
+        "naive_winner": 146.31,
+        "equal_weight": 124.53,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-06-11",
+        "naive_winner": 155.07,
+        "equal_weight": 126.1,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-07-06",
+        "naive_winner": 169.4,
+        "equal_weight": 130.21,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-07-29",
+        "naive_winner": 156.9,
+        "equal_weight": 129.84,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-08-21",
+        "naive_winner": 140.51,
+        "equal_weight": 125.99,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-09-15",
+        "naive_winner": 148.62,
+        "equal_weight": 128.99,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-10-08",
+        "naive_winner": 154.68,
+        "equal_weight": 132.2,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-11-02",
+        "naive_winner": 172.0,
+        "equal_weight": 136.24,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-11-25",
+        "naive_winner": 161.04,
+        "equal_weight": 133.31,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2020-12-18",
+        "naive_winner": 151.65,
+        "equal_weight": 131.91,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-01-12",
+        "naive_winner": 154.41,
+        "equal_weight": 132.94,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-02-04",
+        "naive_winner": 154.43,
+        "equal_weight": 134.02,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-03-01",
+        "naive_winner": 147.88,
+        "equal_weight": 130.63,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-03-24",
+        "naive_winner": 160.9,
+        "equal_weight": 136.41,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-04-16",
+        "naive_winner": 177.68,
+        "equal_weight": 142.42,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-05-11",
+        "naive_winner": 163.54,
+        "equal_weight": 141.51,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-06-03",
+        "naive_winner": 166.68,
+        "equal_weight": 140.82,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-06-28",
+        "naive_winner": 169.51,
+        "equal_weight": 143.17,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-07-21",
+        "naive_winner": 179.09,
+        "equal_weight": 144.25,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-08-13",
+        "naive_winner": 171.26,
+        "equal_weight": 141.09,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-09-07",
+        "naive_winner": 177.03,
+        "equal_weight": 141.22,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-09-30",
+        "naive_winner": 159.74,
+        "equal_weight": 134.52,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-10-25",
+        "naive_winner": 155.99,
+        "equal_weight": 123.81,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-11-17",
+        "naive_winner": 161.06,
+        "equal_weight": 124.73,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2021-12-10",
+        "naive_winner": 160.53,
+        "equal_weight": 126.01,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-01-04",
+        "naive_winner": 160.44,
+        "equal_weight": 122.77,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-01-27",
+        "naive_winner": 163.43,
+        "equal_weight": 121.59,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-02-21",
+        "naive_winner": 162.61,
+        "equal_weight": 120.87,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-03-16",
+        "naive_winner": 162.38,
+        "equal_weight": 122.45,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-04-08",
+        "naive_winner": 169.19,
+        "equal_weight": 123.02,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-05-03",
+        "naive_winner": 170.98,
+        "equal_weight": 121.69,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-05-26",
+        "naive_winner": 183.68,
+        "equal_weight": 121.92,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-06-20",
+        "naive_winner": 179.7,
+        "equal_weight": 125.86,
+        "phase": "Out-of-Sample"
+      },
+      {
+        "date": "2022-07-13",
+        "naive_winner": 180.73,
+        "equal_weight": 126.38,
+        "phase": "Out-of-Sample"
+      }
+    ],
+    "takeaway": "On a synthetic market with ZERO true alpha, sweeping 36 rules found a naive winner (Mom-126d Top-1 Reb-5d) with an apparent in-sample Sharpe of 0.77, which shifted to -0.25 out-of-sample. Meridian's CSCV flags a 77.4% Probability of Backtest Overfitting (PBO) and Deflated Sharpe Ratio of 36.5%."
+  }
+}

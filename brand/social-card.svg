@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="Meridian Devpost Social Banner">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B101B"/>
+      <stop offset="55%" stop-color="#11192B"/>
+      <stop offset="100%" stop-color="#0E1F24"/>
+    </linearGradient>
+    <linearGradient id="og-emerald" x1="110" y1="260" x2="260" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="60%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="og-amber" x1="100" y1="150" x2="270" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <!-- Subtle architectural coordinate grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <!-- Decorative confidence band wave across right side -->
+  <path d="M620 470 C740 420, 810 310, 910 325 C1010 340, 1080 215, 1180 180 L1180 285 C1080 315, 1010 420, 910 405 C810 390, 740 475, 620 515 Z" fill="#10B981" fill-opacity="0.11"/>
+  <path d="M620 492 C740 448, 810 350, 910 365 C1010 380, 1080 265, 1180 232" stroke="#10B981" stroke-width="3.2" fill="none"/>
+  <path d="M620 500 C740 475, 810 415, 910 430 C1010 445, 1080 380, 1180 355" stroke="#64748B" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+
+  <!-- Emblem Container -->
+  <g transform="translate(88, 128) scale(1.35)">
+    <rect x="6" y="6" width="116" height="116" rx="28" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="64" cy="64" r="41" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <line x1="64" y1="17" x2="64" y2="25" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="64" y1="103" x2="64" y2="111" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M29 80 C43 52, 54 44, 64 56 C74 68, 85 46, 99 36 L99 54 C85 62, 74 82, 64 70 C54 58, 43 66, 29 90 Z" fill="#10B981" fill-opacity="0.18"/>
+    <line x1="64" y1="27" x2="64" y2="101" stroke="#334155" stroke-width="1.4"/>
+    <path d="M31 87 L45 45 L64 68 L83 41 L97 87" stroke="url(#og-emerald)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 77 Q64 49 100 51" stroke="url(#og-amber)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <polygon points="64,25 69,36 64,41 59,36" fill="#F8FAFC"/>
+    <circle cx="64" cy="68" r="4.5" fill="#F59E0B" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="83" cy="41" r="3.8" fill="#34D399" stroke="#0F172A" stroke-width="1.8"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="295" y="218" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" letter-spacing="6">MERIDIAN</text>
+  <text x="298" y="264" fill="#34D399" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="20" font-weight="600" letter-spacing="4">EVIDENCE-FIRST AI FINANCE WORKBENCH</text>
+
+  <text x="96" y="382" fill="#E2E8F0" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="28" font-weight="500">Test ideas across portfolios, market regimes, risk shocks,</text>
+  <text x="96" y="422" fill="#E2E8F0" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="28" font-weight="500">and personal financial decisions — then inspect the proof</text>
+  <text x="96" y="462" fill="#F59E0B" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="28" font-weight="600">and exact failure modes before trusting any model.</text>
+
+  <!-- Metric Pills -->
+  <g font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="600">
+    <rect x="96" y="516" width="215" height="40" rx="20" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="116" y="541" fill="#A7F3D0">CAUSAL HMM &amp; CONFORMAL</text>
+
+    <rect x="328" y="516" width="210" height="40" rx="20" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="348" y="541" fill="#BAE6FD">DSR · CSCV PBO · FF5 HAC</text>
+
+    <rect x="555" y="516" width="235" height="40" rx="20" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="575" y="541" fill="#FDE68A">20-YR REAL + CRSP DATA</text>
+
+    <rect x="807" y="516" width="248" height="40" rx="20" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.45"/>
+    <text x="827" y="541" fill="#E2E8F0">ZERO LOOK-AHEAD VERIFIED</text>
+  </g>
+</svg>

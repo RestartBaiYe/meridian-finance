@@ -1,0 +1,232 @@
+{
+  "dataset_name": "Meridian Verified Multi-Asset ETF & Academic CRSP Factor Snapshot",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-11T07:24:47Z",
+  "universes": {
+    "etf_multi_asset": {
+      "title": "Multi-Asset Public ETF Universe (9 ETFs)",
+      "description": "Liquid multi-asset ETFs spanning US/Intl equities, Treasuries, gold, REITs, commodities, and short-term cash proxy.",
+      "start": "2006-03-01",
+      "end": "2026-12-10",
+      "trading_days": 5229,
+      "assets": [
+        {
+          "ticker": "SPY",
+          "name": "SPDR S&P 500 ETF Trust",
+          "asset_class": "US Large-Cap Equities",
+          "role": "Core Equity Growth",
+          "inception": "1993-01-22"
+        },
+        {
+          "ticker": "QQQ",
+          "name": "Invesco QQQ Trust (Nasdaq-100)",
+          "asset_class": "US Growth / Tech Equities",
+          "role": "Secular Growth / Duration Equity",
+          "inception": "1999-03-10"
+        },
+        {
+          "ticker": "EFA",
+          "name": "iShares MSCI EAFE ETF",
+          "asset_class": "Developed International Equities",
+          "role": "Geographic Diversification",
+          "inception": "2001-08-14"
+        },
+        {
+          "ticker": "IEF",
+          "name": "iShares 7-10 Year Treasury Bond ETF",
+          "asset_class": "Intermediate US Treasuries",
+          "role": "Core Fixed Income / Deflation Hedge",
+          "inception": "2002-07-22"
+        },
+        {
+          "ticker": "TLT",
+          "name": "iShares 20+ Year Treasury Bond ETF",
+          "asset_class": "Long-Duration US Treasuries",
+          "role": "Crisis Tail Hedge (Rate-Sensitive)",
+          "inception": "2002-07-22"
+        },
+        {
+          "ticker": "GLD",
+          "name": "SPDR Gold Shares",
+          "asset_class": "Gold / Precious Metals",
+          "role": "Monetary & Geopolitical Hedge",
+          "inception": "2004-11-18"
+        },
+        {
+          "ticker": "VNQ",
+          "name": "Vanguard Real Estate ETF",
+          "asset_class": "US Real Estate (REITs)",
+          "role": "Real Assets / Income",
+          "inception": "2004-09-23"
+        },
+        {
+          "ticker": "DBC",
+          "name": "Invesco DB Commodity Index Tracking Fund",
+          "asset_class": "Broad Commodities",
+          "role": "Inflation Shock Hedge",
+          "inception": "2006-02-03"
+        },
+        {
+          "ticker": "SHY",
+          "name": "iShares 1-3 Year Treasury Bond ETF",
+          "asset_class": "Short-Term Treasuries / Cash Proxy",
+          "role": "Capital Preservation / Defensive Reserve",
+          "inception": "2002-07-22"
+        }
+      ],
+      "source": "Yahoo Finance v8 historical daily dividend- and split-adjusted close prices (educational & non-commercial research use)."
+    },
+    "kf_10_industry": {
+      "title": "Kenneth French 10 Industry CRSP Portfolios (Survivorship-Bias-Free)",
+      "description": "Value-weighted academic equity sector portfolios constructed from all NYSE, AMEX, and NASDAQ stocks (CRSP).",
+      "start": "2006-03-01",
+      "end": "2026-10-30",
+      "trading_days": 5201,
+      "assets": [
+        {
+          "ticker": "NoDur",
+          "name": "Consumer Nondurables",
+          "asset_class": "Defensive Equity Sector",
+          "role": "Food, Tobacco, Textiles, Household"
+        },
+        {
+          "ticker": "Durbl",
+          "name": "Consumer Durables",
+          "asset_class": "Cyclical Equity Sector",
+          "role": "Autos, Appliances, Furniture"
+        },
+        {
+          "ticker": "Manuf",
+          "name": "Manufacturing",
+          "asset_class": "Industrial Equity Sector",
+          "role": "Machinery, Chemicals, Paper"
+        },
+        {
+          "ticker": "Enrgy",
+          "name": "Energy",
+          "asset_class": "Real-Asset Equity Sector",
+          "role": "Oil, Gas, Coal Extraction"
+        },
+        {
+          "ticker": "HiTec",
+          "name": "Business Equipment & Tech",
+          "asset_class": "Growth Equity Sector",
+          "role": "Computers, Software, Electronics"
+        },
+        {
+          "ticker": "Telcm",
+          "name": "Telecommunications",
+          "asset_class": "Communications Sector",
+          "role": "Telephone & Media Transmission"
+        },
+        {
+          "ticker": "Shops",
+          "name": "Wholesale & Retail",
+          "asset_class": "Consumer Equity Sector",
+          "role": "Retail, Wholesale, Services"
+        },
+        {
+          "ticker": "Hlth",
+          "name": "Healthcare & Biotech",
+          "asset_class": "Defensive Growth Sector",
+          "role": "Medical Equipment, Drugs, Care"
+        },
+        {
+          "ticker": "Utils",
+          "name": "Utilities",
+          "asset_class": "Defensive Income Sector",
+          "role": "Regulated Electric & Gas"
+        },
+        {
+          "ticker": "Other",
+          "name": "Financials & Other",
+          "asset_class": "Broad Equity Sector",
+          "role": "Finance, Construction, Transport"
+        }
+      ],
+      "source": "Kenneth R. French Data Library, Tuck School of Business at Dartmouth (mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)."
+    }
+  },
+  "factor_and_rate_sources": {
+    "fama_french_5_factors": {
+      "start": "2006-03-01",
+      "end": "2026-10-30",
+      "trading_days": 5201,
+      "columns": [
+        "Mkt-RF",
+        "SMB",
+        "HML",
+        "RMW",
+        "CMA",
+        "RF"
+      ],
+      "source": "Kenneth R. French Data Library \u2014 Fama/French 5 Factors (2x3) Daily."
+    },
+    "risk_free_rate": "Kenneth French daily 1-Month U.S. Treasury Bill return (RF) bridged on trailing months with Yahoo Finance ^IRX (13-Week T-Bill Index)."
+  },
+  "files": {
+    "market_prices.csv": {
+      "path": "data/processed/market_prices.csv",
+      "sha256": "0d2eae32e2c573faf92cfa8e4a36d565bf2811c100657db5e7287c903363d8bd",
+      "rows": 5229,
+      "columns": [
+        "SPY",
+        "QQQ",
+        "EFA",
+        "IEF",
+        "TLT",
+        "GLD",
+        "VNQ",
+        "DBC",
+        "SHY"
+      ]
+    },
+    "macro_rates.csv": {
+      "path": "data/processed/macro_rates.csv",
+      "sha256": "444d51322031200d43d1203f700efeaf006c2c6046400580e2f8674d60239fda",
+      "rows": 5229,
+      "columns": [
+        "rf_annual_pct",
+        "rf_daily",
+        "rf_source"
+      ]
+    },
+    "fama_french_5_factors.csv": {
+      "path": "data/processed/fama_french_5_factors.csv",
+      "sha256": "758c73bc908d6f47ce9278d15814551f3c32d320bc9b408587c796a1e6a7da88",
+      "rows": 5201,
+      "columns": [
+        "Mkt-RF",
+        "SMB",
+        "HML",
+        "RMW",
+        "CMA",
+        "RF"
+      ]
+    },
+    "kf_10_industry_prices.csv": {
+      "path": "data/processed/kf_10_industry_prices.csv",
+      "sha256": "a56ce42016deccad32572d07791d4078fc3768d24e31a0e71733b49d8d249df3",
+      "rows": 5201,
+      "columns": [
+        "NoDur",
+        "Durbl",
+        "Manuf",
+        "Enrgy",
+        "HiTec",
+        "Telcm",
+        "Shops",
+        "Hlth",
+        "Utils",
+        "Other"
+      ]
+    }
+  },
+  "methodology_and_caveats": [
+    "ETF prices are split- and dividend-adjusted closes (pre-tax total-return proxy assuming frictionless dividend reinvestment).",
+    "Calendar alignment uses a strict inner join across assets with zero synthetic backfill or interpolation.",
+    "Risk-free rates are strictly backward-looking aligned (ffill only on bond-market holidays) to eliminate look-ahead leakage.",
+    "Universe-selection caveat: The 9-ETF universe consists of major surviving funds incepted on or before Feb 2006. To verify results without ETF survivorship/selection bias, Meridian also bundles the survivorship-bias-free Kenneth French CRSP 10-Industry dataset.",
+    "Taxes, dividend withholding, borrow costs, and order-book market impact beyond configured bps slippage are not captured in raw close prices."
+  ]
+}
